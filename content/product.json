@@ -1,0 +1,39 @@
+{
+  "name": "Cactus Identifier: Pereska",
+  "short_name": "Pereska",
+  "tagline": "Know your cactus. Keep it thriving.",
+  "botanical_origin": "Named after Pereskia, a remarkable genus of leafy cacti.",
+  "accuracy_statement": "See likely matches, compare lookalikes, and know when identification is uncertain.",
+  "species_scope": "Trained on 385 cacti, succulents, and common lookalikes including Euphorbia, crested, monstrose, variegated, and grafted specimens.",
+  "app_id": "6762446386",
+  "android_package": "com.novarights.identifier.cactus",
+  "apple_pt": "128630855",
+  "site_url": "https://pereska.app",
+  "app_entity_id": "https://pereska.app/#app",
+  "install_url": "https://apps.apple.com/app/id6762446386",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.novarights.identifier.cactus",
+  "publisher_name": "Nova Rights LLC",
+  "publisher_url": "https://www.novarights.com/",
+  "privacy_url": "https://www.novarights.com/privacy",
+  "terms_url": "https://www.novarights.com/terms",
+  "operating_system": "iOS and Android",
+  "verified_as_of": "2026-12-20",
+  "homepage_lastmod": "2026-12-20",
+  "pricing": {
+    "download_price_usd": "0",
+    "free_tier_summary": "Free download with basic cactus identification, core botanical profiles, and starter collection tracking.",
+    "pro_weekly_usd": "3.99",
+    "pro_weekly_trial": "3-day free trial",
+    "pro_annual_usd": "29.99",
+    "pro_summary": "Optional Pereska Pro subscription ($3.99/week with a 3-day free trial, or $29.99/year on the US App Store; regional prices vary). Unlocks unlimited Photo Cactus Doctor diagnostics, sibling lookalike comparisons, unlimited collection logs, dormancy-aware care tracking, and full CSV export."
+  },
+  "privacy_highlights": [
+    "Automatic EXIF GPS metadata stripping before photos leave your device so rare plant locations and backyard coordinates stay private.",
+    "Full CSV collection export with field numbers, graft notes, and care logs so you always own your data."
+  ],
+  "limitations": [
+    "Photo-based identification cannot guarantee 100% botanical certainty for juvenile seedlings, unlabeled hybrids, or sterile stems without flowers; Pereska surfaces sibling lookalikes and flags low-confidence matches.",
+    "Photo Cactus Doctor provides horticultural triage guidance and cannot replace laboratory pathology for quarantine or agricultural clearance.",
+    "Pereska Pro is a recurring subscription ($3.99/week with 3-day trial or $29.99/year in the US) managed through Apple App Store or Google Play."
+  ]
+}

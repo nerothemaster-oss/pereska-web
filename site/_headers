@@ -1,0 +1,33 @@
+/assets/*
+  Cache-Control: public, max-age=604800
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+/llms-full.txt
+  Content-Type: text/plain; charset=utf-8
+/guides/cactus-corking-vs-rot.md
+  Link: <https://pereska.app/guides/cactus-corking-vs-rot/>; rel="canonical"
+  Content-Type: text/markdown; charset=utf-8
+/guides/euphorbia-vs-cactus.md
+  Link: <https://pereska.app/guides/euphorbia-vs-cactus/>; rel="canonical"
+  Content-Type: text/markdown; charset=utf-8
+/guides/cactus-etiolation-grow-light-ppfd.md
+  Link: <https://pereska.app/guides/cactus-etiolation-grow-light-ppfd/>; rel="canonical"
+  Content-Type: text/markdown; charset=utf-8
+/guides/cactus-winter-dormancy-watering.md
+  Link: <https://pereska.app/guides/cactus-winter-dormancy-watering/>; rel="canonical"
+  Content-Type: text/markdown; charset=utf-8
+/guides/san-pedro-vs-peruvian-torch-lookalikes.md
+  Link: <https://pereska.app/guides/san-pedro-vs-peruvian-torch-lookalikes/>; rel="canonical"
+  Content-Type: text/markdown; charset=utf-8
+/guides/crested-vs-monstrose-cactus.md
+  Link: <https://pereska.app/guides/crested-vs-monstrose-cactus/>; rel="canonical"
+  Content-Type: text/markdown; charset=utf-8
+/guides/cactus-soil-mix-grit-ratio.md
+  Link: <https://pereska.app/guides/cactus-soil-mix-grit-ratio/>; rel="canonical"
+  Content-Type: text/markdown; charset=utf-8
+/guides/remove-glued-straw-flower-moon-cactus.md
+  Link: <https://pereska.app/guides/remove-glued-straw-flower-moon-cactus/>; rel="canonical"
+  Content-Type: text/markdown; charset=utf-8

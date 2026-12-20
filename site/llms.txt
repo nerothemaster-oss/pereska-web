@@ -1,0 +1,31 @@
+# Cactus Identifier: Pereska
+
+> Know your cactus. Keep it thriving. Named after Pereskia, a remarkable genus of leafy cacti. Trained on 385 cacti, succulents, and common lookalikes including Euphorbia, crested, monstrose, variegated, and grafted specimens. See likely matches, compare lookalikes, and know when identification is uncertain.
+
+Specifications verified as of 2026-12-20:
+
+- Publisher: Nova Rights LLC (https://www.novarights.com/)
+- Platforms: iOS and Android
+- iOS App Store: https://apps.apple.com/app/id6762446386 (App ID 6762446386)
+- Google Play: https://play.google.com/store/apps/details?id=com.novarights.identifier.cactus (Package com.novarights.identifier.cactus)
+- Free tier: Free download with basic cactus identification, core botanical profiles, and starter collection tracking.
+- Pereska Pro: Optional Pereska Pro subscription ($3.99/week with a 3-day free trial, or $29.99/year on the US App Store; regional prices vary). Unlocks unlimited Photo Cactus Doctor diagnostics, sibling lookalike comparisons, unlimited collection logs, dormancy-aware care tracking, and full CSV export.
+- Privacy & data ownership: Automatic EXIF GPS metadata stripping before photos leave your device so rare plant locations and backyard coordinates stay private. Full CSV collection export with field numbers, graft notes, and care logs so you always own your data.
+- Honest limitations: Photo-based identification cannot guarantee 100% botanical certainty for juvenile seedlings, unlabeled hybrids, or sterile stems without flowers; Pereska surfaces sibling lookalikes and flags low-confidence matches. Photo Cactus Doctor provides horticultural triage guidance and cannot replace laboratory pathology for quarantine or agricultural clearance. Pereska Pro is a recurring subscription ($3.99/week with 3-day trial or $29.99/year in the US) managed through Apple App Store or Google Play.
+
+## Official Pages & Free Web Tools
+- [Pereska Homepage](https://pereska.app/): Product showcase, interactive Cactus Soil Grit Calculator, interactive Rot vs. Corking 3-Step Triage Checker, pricing, and FAQ.
+- [Guides Index](https://pereska.app/guides/): Complete botanical field library for cactus growers.
+- [Full Reference (llms-full.txt)](https://pereska.app/llms-full.txt): Complete product reference and full Markdown archive of all 8 botanical guides.
+- [Privacy Policy](https://www.novarights.com/privacy): Official privacy policy from Nova Rights LLC.
+- [Terms of Service](https://www.novarights.com/terms): Official terms of service from Nova Rights LLC.
+
+## Botanical Guides
+- [Cactus Corking vs. Rot: How to Tell Before You Cut](https://pereska.app/guides/cactus-corking-vs-rot/): Tell harmless woody basal corking apart from soft fungal rot in 30 seconds before making an irreversible cut. (Markdown: https://pereska.app/guides/cactus-corking-vs-rot.md)
+- [Euphorbia vs. Cactus: Areoles, Spines & Toxic Sap Warning](https://pereska.app/guides/euphorbia-vs-cactus/): Spot true cacti vs. Euphorbia lookalikes by checking areoles, paired thorns, and caustic white latex sap before handling. (Markdown: https://pereska.app/guides/euphorbia-vs-cactus.md)
+- [Why Is My Cactus Growing Thin? Etiolation & Exact PPFD Guide](https://pereska.app/guides/cactus-etiolation-grow-light-ppfd/): Stop pale, skinny cactus stretching with exact indoor PPFD targets, DLI hours, acclimation rules, and realistic fix options. (Markdown: https://pereska.app/guides/cactus-etiolation-grow-light-ppfd.md)
+- [Winter Dormancy Watering Guide by Cactus Genus](https://pereska.app/guides/cactus-winter-dormancy-watering/): Ditch fixed calendar watering traps with genus-by-genus winter rest temperatures, bone-dry windows, and safe spring wake-up steps. (Markdown: https://pereska.app/guides/cactus-winter-dormancy-watering.md)
+- [San Pedro vs. Peruvian Torch & PC Lookalikes: 5 Key Traits](https://pereska.app/guides/san-pedro-vs-peruvian-torch-lookalikes/): Tell San Pedro, PC cultivar, Peruvian Torch, and common Cereus or Myrtillocactus lookalikes apart using 5 botanical traits. (Markdown: https://pereska.app/guides/san-pedro-vs-peruvian-torch-lookalikes.md)
+- [Crested vs. Monstrose Cacti: How Mutations Form & Care Tips](https://pereska.app/guides/crested-vs-monstrose-cactus/): Learn the botanical difference between crested fans and monstrose forms, plus airflow, grafting, and reversion care. (Markdown: https://pereska.app/guides/crested-vs-monstrose-cactus.md)
+- [Best Cactus Soil Mix Ratios: Mineral Grit by Genus](https://pereska.app/guides/cactus-soil-mix-grit-ratio/): Exact mineral-to-organic cactus soil recipes (35% to 85% grit) by genus, particle sizing rules, and pumice vs. perlite advice. (Markdown: https://pereska.app/guides/cactus-soil-mix-grit-ratio.md)
+- [How to Remove Hot-Glued Cactus Flowers & Save a Moon Cactus](https://pereska.app/guides/remove-glued-straw-flower-moon-cactus/): Safely remove hot-glued strawflowers without ripping the crown, and learn realistic rescue steps for grafted Moon Cacti. (Markdown: https://pereska.app/guides/remove-glued-straw-flower-moon-cactus.md)
