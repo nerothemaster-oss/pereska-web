@@ -3,8 +3,8 @@
   "short_name": "Pereska",
   "tagline": "Know your cactus. Keep it thriving.",
   "botanical_origin": "Named after Pereskia, a remarkable genus of leafy cacti.",
-  "accuracy_statement": "See likely matches, compare lookalikes, and know when identification is uncertain.",
-  "species_scope": "Trained on 385 cacti, succulents, and common lookalikes including Euphorbia, crested, monstrose, variegated, and grafted specimens.",
+  "accuracy_statement": "Shows honest match indicators (Strong match or Possible match), surfaces close lookalike candidates, and flags toxic Euphorbia milky sap and pet hazards.",
+  "species_scope": "Specialist botanical AI for 2,000+ cacti, succulents, and common lookalikes, including rare crests, grafts, variegated cultivars, and toxic Euphorbia.",
   "app_id": "6762446386",
   "android_package": "com.novarights.identifier.cactus",
   "apple_pt": "128630855",
@@ -16,24 +16,25 @@
   "publisher_url": "https://www.novarights.com/",
   "privacy_url": "https://www.novarights.com/privacy",
   "terms_url": "https://www.novarights.com/terms",
-  "operating_system": "iOS and Android",
-  "verified_as_of": "2026-12-20",
-  "homepage_lastmod": "2026-12-20",
+  "help_url": "https://www.novarights.com/help",
+  "operating_system": "iOS, iPadOS, and Android",
+  "verified_as_of": "2026-12-24",
+  "homepage_lastmod": "2026-12-24",
   "pricing": {
     "download_price_usd": "0",
-    "free_tier_summary": "Free download with basic cactus identification, core botanical profiles, and starter collection tracking.",
+    "free_tier_summary": "Free download with 2 free plant identifications every day, rarity & retail estimates, My Plants collection, monthly Care Calendar, species-matched soil-check reminders, visual Appraisal Card sharing, automatic EXIF GPS stripping, and full CSV export.",
     "pro_weekly_usd": "3.99",
     "pro_weekly_trial": "3-day free trial",
     "pro_annual_usd": "29.99",
-    "pro_summary": "Optional Pereska Pro subscription ($3.99/week with a 3-day free trial, or $29.99/year on the US App Store; regional prices vary). Unlocks unlimited Photo Cactus Doctor diagnostics, sibling lookalike comparisons, unlimited collection logs, dormancy-aware care tracking, and full CSV export."
+    "pro_summary": "Optional Pereska Pro subscription ($29.99/year or $3.99/week with a 3-day free trial for eligible new subscribers on the US App Store; regional prices vary). Unlocks unlimited species identifications and full Multi-Photo Cactus Doctor consultations comparing up to 3 photos alongside your watering log."
   },
   "privacy_highlights": [
     "Automatic EXIF GPS metadata stripping before photos leave your device so rare plant locations and backyard coordinates stay private.",
-    "Full CSV collection export with field numbers, graft notes, and care logs so you always own your data."
+    "Your plant collection stays on-device with one-tap CSV export (including nicknames, field numbers, graft details, soil grit %, and notes) and privacy-safe Appraisal Card sharing."
   ],
   "limitations": [
-    "Photo-based identification cannot guarantee 100% botanical certainty for juvenile seedlings, unlabeled hybrids, or sterile stems without flowers; Pereska surfaces sibling lookalikes and flags low-confidence matches.",
-    "Photo Cactus Doctor provides horticultural triage guidance and cannot replace laboratory pathology for quarantine or agricultural clearance.",
-    "Pereska Pro is a recurring subscription ($3.99/week with 3-day trial or $29.99/year in the US) managed through Apple App Store or Google Play."
+    "Photo-based identification cannot guarantee 100% botanical certainty for juvenile seedlings, unlabeled hybrids, or sterile stems without flowers; Pereska displays honest match indicators and close lookalike candidates.",
+    "Multi-Photo Cactus Doctor provides horticultural triage guidance and cannot replace laboratory pathology or medical/veterinary advice.",
+    "Pereska Pro is a recurring subscription ($29.99/year or $3.99/week with a 3-day free trial for eligible users in the US) managed through Apple App Store or Google Play."
   ]
 }

@@ -1,17 +1,17 @@
 # Cactus Identifier: Pereska
 
-> Know your cactus. Keep it thriving. Named after Pereskia, a remarkable genus of leafy cacti. Trained on 385 cacti, succulents, and common lookalikes including Euphorbia, crested, monstrose, variegated, and grafted specimens. See likely matches, compare lookalikes, and know when identification is uncertain.
+> Know your cactus. Keep it thriving. Named after Pereskia, a remarkable genus of leafy cacti. Specialist botanical AI for 2,000+ cacti, succulents, and common lookalikes, including rare crests, grafts, variegated cultivars, and toxic Euphorbia. Shows honest match indicators (Strong match or Possible match), surfaces close lookalike candidates, and flags toxic Euphorbia milky sap and pet hazards.
 
-Specifications verified as of 2026-12-20:
+Specifications verified as of 2026-12-24:
 
 - Publisher: Nova Rights LLC (https://www.novarights.com/)
-- Platforms: iOS and Android
+- Platforms: iOS, iPadOS, and Android
 - iOS App Store: https://apps.apple.com/app/id6762446386 (App ID 6762446386)
 - Google Play: https://play.google.com/store/apps/details?id=com.novarights.identifier.cactus (Package com.novarights.identifier.cactus)
-- Free tier: Free download with basic cactus identification, core botanical profiles, and starter collection tracking.
-- Pereska Pro: Optional Pereska Pro subscription ($3.99/week with a 3-day free trial, or $29.99/year on the US App Store; regional prices vary). Unlocks unlimited Photo Cactus Doctor diagnostics, sibling lookalike comparisons, unlimited collection logs, dormancy-aware care tracking, and full CSV export.
-- Privacy & data ownership: Automatic EXIF GPS metadata stripping before photos leave your device so rare plant locations and backyard coordinates stay private. Full CSV collection export with field numbers, graft notes, and care logs so you always own your data.
-- Honest limitations: Photo-based identification cannot guarantee 100% botanical certainty for juvenile seedlings, unlabeled hybrids, or sterile stems without flowers; Pereska surfaces sibling lookalikes and flags low-confidence matches. Photo Cactus Doctor provides horticultural triage guidance and cannot replace laboratory pathology for quarantine or agricultural clearance. Pereska Pro is a recurring subscription ($3.99/week with 3-day trial or $29.99/year in the US) managed through Apple App Store or Google Play.
+- Free tier: Free download with 2 free plant identifications every day, rarity & retail estimates, My Plants collection, monthly Care Calendar, species-matched soil-check reminders, visual Appraisal Card sharing, automatic EXIF GPS stripping, and full CSV export.
+- Pereska Pro: Optional Pereska Pro subscription ($29.99/year or $3.99/week with a 3-day free trial for eligible new subscribers on the US App Store; regional prices vary). Unlocks unlimited species identifications and full Multi-Photo Cactus Doctor consultations comparing up to 3 photos alongside your watering log.
+- Privacy & data ownership: Automatic EXIF GPS metadata stripping before photos leave your device so rare plant locations and backyard coordinates stay private. Your plant collection stays on-device with one-tap CSV export (including nicknames, field numbers, graft details, soil grit %, and notes) and privacy-safe Appraisal Card sharing.
+- Honest limitations: Photo-based identification cannot guarantee 100% botanical certainty for juvenile seedlings, unlabeled hybrids, or sterile stems without flowers; Pereska displays honest match indicators and close lookalike candidates. Multi-Photo Cactus Doctor provides horticultural triage guidance and cannot replace laboratory pathology or medical/veterinary advice. Pereska Pro is a recurring subscription ($29.99/year or $3.99/week with a 3-day free trial for eligible users in the US) managed through Apple App Store or Google Play.
 
 ## Official Pages & Free Web Tools
 - [Pereska Homepage](https://pereska.app/): Product showcase, interactive Cactus Soil Grit Calculator, interactive Rot vs. Corking 3-Step Triage Checker, pricing, and FAQ.
@@ -32,7 +32,7 @@ Specifications verified as of 2026-12-20:
 
 ---
 
-## Complete Botanical Guide Archive (Reviewed 2026-12-20)
+## Complete Botanical Guide Archive (Reviewed 2026-12-24)
 
 # Cactus Corking vs. Rot: How to Tell Before You Cut
 
