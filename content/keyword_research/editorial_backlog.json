@@ -1,0 +1,339 @@
+{
+  "captured_date": "2026-12-25",
+  "source": "Google Keyword Planner (United States, English, 4 CSV exports, 2,837 unique keywords)",
+  "raw_csv_dir": "content/keyword_research/raw",
+  "backlog": [
+    {
+      "priority": 1,
+      "status": "published",
+      "slug": "cactus-turning-yellow-causes-rescue",
+      "category": "Cactus Doctor",
+      "target_pereska_feature": "Multi-Photo Cactus Doctor (compare up to 3 photos side by side with watering log + 7-day re-check reminder)",
+      "related_guide_slugs": [
+        "cactus-corking-vs-rot",
+        "cactus-soil-mix-grit-ratio"
+      ],
+      "keyword_evidence": {
+        "source": "Google Keyword Planner (US, English)",
+        "captured_date": "2026-12-25",
+        "primary_keyword": "cactus turning yellow",
+        "avg_monthly_searches": "100-1K (GKP mid: 500)",
+        "competition": "Low",
+        "competition_index": 4,
+        "yoy_change": "0% (+900% on 'my cactus is turning yellow')",
+        "cpc_low_usd": "0.65",
+        "cpc_high_usd": "3.09",
+        "secondary_keywords": [
+          "my cactus is turning yellow (100-1K/mo, Low idx 11, +900% YoY, $1.82-$4.66 CPC)",
+          "cactus yellowing (100-1K/mo, Low idx 4)",
+          "prickly pear cactus turning yellow (100-1K/mo, Low idx 1)",
+          "christmas cactus turning yellow (100-1K/mo, Low idx 8)",
+          "overwatered cactus (100-1K/mo, Low idx 1)"
+        ]
+      },
+      "published_date": "2026-12-25"
+    },
+    {
+      "priority": 2,
+      "status": "published",
+      "slug": "white-spots-on-cactus-scale-mealybugs-fungus",
+      "category": "Cactus Doctor",
+      "target_pereska_feature": "Specialist Cactus ID (tell natural Astrophytum trichomes from pests) + Multi-Photo Cactus Doctor recovery tracking",
+      "related_guide_slugs": [
+        "cactus-corking-vs-rot",
+        "euphorbia-vs-cactus"
+      ],
+      "keyword_evidence": {
+        "source": "Google Keyword Planner (US, English)",
+        "captured_date": "2026-12-25",
+        "primary_keyword": "white spots on cactus",
+        "avg_monthly_searches": "100-1K (GKP mid: 500)",
+        "competition": "Low",
+        "competition_index": 3,
+        "yoy_change": "0% (+900% on 'cactus scale')",
+        "cpc_low_usd": "1.46",
+        "cpc_high_usd": "2.97",
+        "secondary_keywords": [
+          "cactus scale (100-1K/mo, Low idx 0, +900% YoY)",
+          "scale insect on cactus (100-1K/mo, Low idx 2)",
+          "mealybugs on cactus (100-1K/mo, Low idx 12, $0.06-$0.93 CPC)",
+          "white spots on a cactus (100-1K/mo, Low idx 3)",
+          "round cactus with white spots (100-1K/mo, Low idx 8)"
+        ]
+      },
+      "published_date": "2026-12-25"
+    },
+    {
+      "priority": 3,
+      "status": "published",
+      "slug": "how-often-to-water-cactus-soil-check-method",
+      "category": "Seasonal Care",
+      "target_pereska_feature": "Soil-Check Care Calendar (species-matched intervals + Warm indoors / Cool winter / Outdoors + Watered / Still damp +7d / Dry Skipped 1-tap log)",
+      "related_guide_slugs": [
+        "cactus-winter-dormancy-watering",
+        "cactus-soil-mix-grit-ratio"
+      ],
+      "keyword_evidence": {
+        "source": "Google Keyword Planner (US, English)",
+        "captured_date": "2026-12-25",
+        "primary_keyword": "how often to water cactus",
+        "avg_monthly_searches": "1K-10K (GKP mid: 5,000)",
+        "competition": "Low",
+        "competition_index": 7,
+        "yoy_change": "0%",
+        "cpc_low_usd": "0.03",
+        "cpc_high_usd": "0.32",
+        "secondary_keywords": [
+          "how often should you water a cactus (1K-10K/mo, Low idx 9)",
+          "how often do you water a cactus (1K-10K/mo, Low idx 9)",
+          "overwatered cactus (100-1K/mo, Low idx 1)",
+          "overwatered vs underwatered christmas cactus (100-1K/mo, Low idx 1, $0.03-$1.84 CPC)"
+        ]
+      },
+      "published_date": "2026-12-25"
+    },
+    {
+      "priority": 4,
+      "status": "queued",
+      "slug": "is-my-cactus-dying-dead-or-recoverable",
+      "category": "Cactus Doctor",
+      "target_pereska_feature": "Multi-Photo Cactus Doctor (3-photo progression check + watering log triage)",
+      "related_guide_slugs": [
+        "cactus-corking-vs-rot",
+        "cactus-winter-dormancy-watering"
+      ],
+      "keyword_evidence": {
+        "source": "Google Keyword Planner (US, English)",
+        "captured_date": "2026-12-25",
+        "primary_keyword": "is my cactus dying",
+        "avg_monthly_searches": "100-1K (GKP mid: 500)",
+        "competition": "Low",
+        "competition_index": 16,
+        "yoy_change": "+900%",
+        "cpc_low_usd": "0.94",
+        "cpc_high_usd": "2.80",
+        "secondary_keywords": [
+          "how to know if my cactus is dying (100-1K/mo, Low idx 0, +900% YoY)",
+          "how to tell if a cactus is dead (100-1K/mo, Low idx 6, $1.73-$3.26 CPC)",
+          "is my christmas cactus dead (100-1K/mo, Low idx 5, +900% YoY, $0.03-$2.27 CPC)"
+        ]
+      }
+    },
+    {
+      "priority": 5,
+      "status": "queued",
+      "slug": "cactus-root-rot-treatment-step-by-step",
+      "category": "Rescue & Rehab",
+      "target_pereska_feature": "Multi-Photo Cactus Doctor (vascular-ring check + 7-day callusing follow-up reminders)",
+      "related_guide_slugs": [
+        "cactus-corking-vs-rot",
+        "cactus-soil-mix-grit-ratio"
+      ],
+      "keyword_evidence": {
+        "source": "Google Keyword Planner (US, English)",
+        "captured_date": "2026-12-25",
+        "primary_keyword": "cactus root rot",
+        "avg_monthly_searches": "100-1K (GKP mid: 500)",
+        "competition": "Low",
+        "competition_index": 0,
+        "yoy_change": "0%",
+        "cpc_low_usd": "0.01",
+        "cpc_high_usd": "1.60",
+        "secondary_keywords": [
+          "cactus root rot treatment (100-1K/mo, Low idx 4)",
+          "cactus rot treatment (100-1K/mo, Low idx 3)",
+          "christmas cactus root rot (100-1K/mo, Low idx 5, $0.01-$1.60 CPC)",
+          "pencil cactus root rot (100-1K/mo, Low idx 5)"
+        ]
+      }
+    },
+    {
+      "priority": 6,
+      "status": "queued",
+      "slug": "is-cactus-toxic-to-cats-safe-cacti-vs-euphorbia",
+      "category": "Botanical ID",
+      "target_pereska_feature": "Toxic Lookalike & Pet Safety Alerts (flags toxic Euphorbia milky sap vs safe true cacti)",
+      "related_guide_slugs": [
+        "euphorbia-vs-cactus"
+      ],
+      "keyword_evidence": {
+        "source": "Google Keyword Planner (US, English)",
+        "captured_date": "2026-12-25",
+        "primary_keyword": "is christmas cactus toxic to cats",
+        "avg_monthly_searches": "1K-10K (GKP mid: 5,000)",
+        "competition": "Low",
+        "competition_index": 11,
+        "yoy_change": "+900%",
+        "cpc_low_usd": "0.03",
+        "cpc_high_usd": "0.33",
+        "secondary_keywords": [
+          "is a christmas cactus poisonous to cats (1K-10K/mo, Low idx 11, +900% YoY)",
+          "is schlumbergera poisonous to cats (1K-10K/mo, Low idx 11, +900% YoY)",
+          "is christmas cactus safe for cats (100-1K/mo, Low idx 9)",
+          "euphorbia vs cactus (100-1K/mo, Low idx 13, +900% YoY)"
+        ]
+      }
+    },
+    {
+      "priority": 7,
+      "status": "queued",
+      "slug": "how-to-repot-a-cactus-without-root-rot",
+      "category": "Seasonal Care",
+      "target_pereska_feature": "My Plants Collector Ledger (pot material, soil grit %, post-repot dry-rest tracking)",
+      "related_guide_slugs": [
+        "cactus-soil-mix-grit-ratio",
+        "cactus-corking-vs-rot"
+      ],
+      "keyword_evidence": {
+        "source": "Google Keyword Planner (US, English)",
+        "captured_date": "2026-12-25",
+        "primary_keyword": "how to repot a cactus plant",
+        "avg_monthly_searches": "1K-10K (GKP mid: 5,000)",
+        "competition": "Low",
+        "competition_index": 8,
+        "yoy_change": "0%",
+        "cpc_low_usd": "0.02",
+        "cpc_high_usd": "0.10",
+        "secondary_keywords": [
+          "how do i repot a cactus (1K-10K/mo, Low idx 8)",
+          "how do you repot a cactus (1K-10K/mo, Low idx 8)",
+          "how to repot a christmas cactus (1K-10K/mo, Medium idx 36)"
+        ]
+      }
+    },
+    {
+      "priority": 8,
+      "status": "queued",
+      "slug": "how-to-propagate-cactus-cuttings-and-pups",
+      "category": "Rescue & Rehab",
+      "target_pereska_feature": "My Plants Collection & Growth Photo Tracking",
+      "related_guide_slugs": [
+        "cactus-soil-mix-grit-ratio",
+        "crested-vs-monstrose-cactus"
+      ],
+      "keyword_evidence": {
+        "source": "Google Keyword Planner (US, English)",
+        "captured_date": "2026-12-25",
+        "primary_keyword": "how to propagate cactus",
+        "avg_monthly_searches": "1K-10K (GKP mid: 5,000)",
+        "competition": "Low",
+        "competition_index": 6,
+        "yoy_change": "0%",
+        "cpc_low_usd": "0.01",
+        "cpc_high_usd": "0.06",
+        "secondary_keywords": [
+          "how to propagate prickly pear cactus (1K-10K/mo, Low idx 3)",
+          "how to propagate cactus pups (100-1K/mo, Low idx 3)",
+          "how to propagate bunny ear cactus (100-1K/mo, Low idx 2)",
+          "how to propagate euphorbia cactus (100-1K/mo, Low idx 6)"
+        ]
+      }
+    },
+    {
+      "priority": 9,
+      "status": "queued",
+      "slug": "cactus-sunburn-identification-and-recovery",
+      "category": "Cactus Doctor",
+      "target_pereska_feature": "Multi-Photo Cactus Doctor (separate permanent sunburn scars from active fungal spread)",
+      "related_guide_slugs": [
+        "cactus-etiolation-grow-light-ppfd",
+        "cactus-corking-vs-rot"
+      ],
+      "keyword_evidence": {
+        "source": "Google Keyword Planner (US, English)",
+        "captured_date": "2026-12-25",
+        "primary_keyword": "cactus sunburn",
+        "avg_monthly_searches": "100-1K (GKP mid: 500)",
+        "competition": "Low",
+        "competition_index": 0,
+        "yoy_change": "-90%",
+        "cpc_low_usd": "0.00",
+        "cpc_high_usd": "0.00",
+        "secondary_keywords": [
+          "christmas cactus sunburn (100-1K/mo, Low idx 6)",
+          "cactus turning brown (100-1K/mo, Low idx 7, $0.05-$2.92 CPC)"
+        ]
+      }
+    },
+    {
+      "priority": 10,
+      "status": "queued",
+      "slug": "wrinkled-cactus-thirsty-or-rotting-roots",
+      "category": "Cactus Doctor",
+      "target_pereska_feature": "Multi-Photo Cactus Doctor + Care Calendar dryness logs",
+      "related_guide_slugs": [
+        "cactus-winter-dormancy-watering",
+        "cactus-corking-vs-rot"
+      ],
+      "keyword_evidence": {
+        "source": "Google Keyword Planner (US, English)",
+        "captured_date": "2026-12-25",
+        "primary_keyword": "christmas cactus limp and wrinkled",
+        "avg_monthly_searches": "100-1K (GKP mid: 500)",
+        "competition": "Low",
+        "competition_index": 19,
+        "yoy_change": "0%",
+        "cpc_low_usd": "0.03",
+        "cpc_high_usd": "1.52",
+        "secondary_keywords": [
+          "bunny ear cactus wrinkled (100-1K/mo, Low idx 22)",
+          "fishbone cactus wrinkled (100-1K/mo, Low idx 22, +900% YoY)",
+          "overwatered vs underwatered christmas cactus (100-1K/mo, Low idx 1, $0.03-$1.84 CPC)"
+        ]
+      }
+    },
+    {
+      "priority": 11,
+      "status": "queued",
+      "slug": "how-to-identify-your-cactus-species-from-a-photo",
+      "category": "Botanical ID",
+      "target_pereska_feature": "Specialist Cactus & Succulent AI (2,000+ species, Strong/Possible match + Close Matches + Rarity & Appraisal Cards)",
+      "related_guide_slugs": [
+        "euphorbia-vs-cactus",
+        "san-pedro-vs-peruvian-torch-lookalikes"
+      ],
+      "keyword_evidence": {
+        "source": "Google Keyword Planner (US, English)",
+        "captured_date": "2026-12-25",
+        "primary_keyword": "cactus identifier",
+        "avg_monthly_searches": "100-1K (GKP mid: 500)",
+        "competition": "Low",
+        "competition_index": 18,
+        "yoy_change": "0%",
+        "cpc_low_usd": "0.70",
+        "cpc_high_usd": "1.97",
+        "secondary_keywords": [
+          "identify cactus (100-1K/mo, Medium idx 43, $0.49-$1.78 CPC)",
+          "types of cactus (10K-100K/mo, Medium idx 55, $0.07-$1.41 CPC)",
+          "rare cactus (1K-10K/mo, High idx 98, +900% YoY, $0.21-$0.61 CPC)"
+        ]
+      }
+    },
+    {
+      "priority": 12,
+      "status": "queued",
+      "slug": "how-to-propagate-christmas-cactus-cuttings",
+      "category": "Seasonal Care",
+      "target_pereska_feature": "My Plants Collection + Epiphyte Soil-Check Reminders",
+      "related_guide_slugs": [
+        "cactus-soil-mix-grit-ratio",
+        "cactus-winter-dormancy-watering"
+      ],
+      "keyword_evidence": {
+        "source": "Google Keyword Planner (US, English)",
+        "captured_date": "2026-12-25",
+        "primary_keyword": "how to propagate a christmas cactus",
+        "avg_monthly_searches": "1K-10K (GKP mid: 5,000)",
+        "competition": "Low",
+        "competition_index": 28,
+        "yoy_change": "+900%",
+        "cpc_low_usd": "0.02",
+        "cpc_high_usd": "0.05",
+        "secondary_keywords": [
+          "how to propagate christmas cactus cuttings (1K-10K/mo, Low idx 28, +900% YoY)",
+          "how to root a christmas cactus (1K-10K/mo, Low idx 31)"
+        ]
+      }
+    }
+  ]
+}

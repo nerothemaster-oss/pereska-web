@@ -362,6 +362,7 @@ def render_nav(product: Dict[str, Any], ct: str) -> str:
         '<a href="/#screens">App Tour</a>'
         '<a href="/#tools">Tools</a>'
         '<a href="/guides/" class="keep">Guides</a>'
+        '<a href="/blog/" class="keep">Blog</a>'
         f'<a class="btn btn-primary" href="{url}">Get Pereska</a>'
         '</nav></div></header>'
     )
@@ -379,6 +380,7 @@ def render_footer(product: Dict[str, Any], ct: str) -> str:
         '<a href="/">Home</a>'
         '<a href="/#tools">Calculators</a>'
         '<a href="/guides/">All Guides</a>'
+        '<a href="/blog/">Blog</a>'
         f'<a href="{ios_u}">iOS App Store</a>'
         f'<a href="{play_u}">Google Play</a>'
         '<a href="/llms.txt">llms.txt</a>'

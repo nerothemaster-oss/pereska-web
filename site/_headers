@@ -7,6 +7,8 @@
   Content-Type: text/plain; charset=utf-8
 /llms-full.txt
   Content-Type: text/plain; charset=utf-8
+/blog/feed.xml
+  Content-Type: application/rss+xml; charset=utf-8
 /guides/cactus-corking-vs-rot.md
   Link: <https://pereska.app/guides/cactus-corking-vs-rot/>; rel="canonical"
   Content-Type: text/markdown; charset=utf-8
@@ -30,4 +32,13 @@
   Content-Type: text/markdown; charset=utf-8
 /guides/remove-glued-straw-flower-moon-cactus.md
   Link: <https://pereska.app/guides/remove-glued-straw-flower-moon-cactus/>; rel="canonical"
+  Content-Type: text/markdown; charset=utf-8
+/blog/white-spots-on-cactus-scale-mealybugs-fungus.md
+  Link: <https://pereska.app/blog/white-spots-on-cactus-scale-mealybugs-fungus/>; rel="canonical"
+  Content-Type: text/markdown; charset=utf-8
+/blog/how-often-to-water-cactus-soil-check-method.md
+  Link: <https://pereska.app/blog/how-often-to-water-cactus-soil-check-method/>; rel="canonical"
+  Content-Type: text/markdown; charset=utf-8
+/blog/cactus-turning-yellow-causes-rescue.md
+  Link: <https://pereska.app/blog/cactus-turning-yellow-causes-rescue/>; rel="canonical"
   Content-Type: text/markdown; charset=utf-8

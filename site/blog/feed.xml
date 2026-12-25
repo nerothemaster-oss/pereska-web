@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Pereska Blog — Cactus Diagnosis, ID &amp; Grower Notes</title>
+    <link>https://pereska.app/blog/</link>
+    <atom:link href="https://pereska.app/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Practical cactus &amp; succulent diagnosis, lookalike ID, and care playbooks from Pereska.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 25 Dec 2026 03:30:30 +0000</lastBuildDate>
+    <item>
+      <title>White Spots on Cactus: How to Tell Scale, Mealybugs, Fungus, and Natural Markings Apart</title>
+      <link>https://pereska.app/blog/white-spots-on-cactus-scale-mealybugs-fungus/</link>
+      <guid isPermaLink="true">https://pereska.app/blog/white-spots-on-cactus-scale-mealybugs-fungus/</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Cactus Doctor</category>
+      <description>Found white spots on cactus stems? Use a quick alcohol swab test to tell cactus scale, mealybugs, mold, and natural Astrophytum flecks apart safely.</description>
+    </item>
+    <item>
+      <title>How Often to Water a Cactus: The Wooden Skewer Soil-Check Method</title>
+      <link>https://pereska.app/blog/how-often-to-water-cactus-soil-check-method/</link>
+      <guid isPermaLink="true">https://pereska.app/blog/how-often-to-water-cactus-soil-check-method/</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Watering &amp; Soil</category>
+      <description>Learn how often to water a cactus indoors, outdoors, and in winter with the wooden skewer soil-check method, plus how to spot an overwatered cactus.</description>
+    </item>
+    <item>
+      <title>Cactus Turning Yellow? How to Diagnose the Cause and Save It</title>
+      <link>https://pereska.app/blog/cactus-turning-yellow-causes-rescue/</link>
+      <guid isPermaLink="true">https://pereska.app/blog/cactus-turning-yellow-causes-rescue/</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Cactus Doctor</category>
+      <description>Cactus turning yellow from rot, sunscald, or thirst? Check firmness, pattern, and roots in 60 seconds to diagnose cactus yellowing and save it.</description>
+    </item>
+  </channel>
+</rss>
