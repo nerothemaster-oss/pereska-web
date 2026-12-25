@@ -94,7 +94,7 @@
     },
     {
       "priority": 4,
-      "status": "queued",
+      "status": "published",
       "slug": "is-my-cactus-dying-dead-or-recoverable",
       "category": "Cactus Doctor",
       "target_pereska_feature": "Multi-Photo Cactus Doctor (3-photo progression check + watering log triage)",
@@ -117,7 +117,8 @@
           "how to tell if a cactus is dead (100-1K/mo, Low idx 6, $1.73-$3.26 CPC)",
           "is my christmas cactus dead (100-1K/mo, Low idx 5, +900% YoY, $0.03-$2.27 CPC)"
         ]
-      }
+      },
+      "published_date": "2026-12-25"
     },
     {
       "priority": 5,
@@ -149,7 +150,7 @@
     },
     {
       "priority": 6,
-      "status": "queued",
+      "status": "published",
       "slug": "is-cactus-toxic-to-cats-safe-cacti-vs-euphorbia",
       "category": "Botanical ID",
       "target_pereska_feature": "Toxic Lookalike & Pet Safety Alerts (flags toxic Euphorbia milky sap vs safe true cacti)",
@@ -172,7 +173,8 @@
           "is christmas cactus safe for cats (100-1K/mo, Low idx 9)",
           "euphorbia vs cactus (100-1K/mo, Low idx 13, +900% YoY)"
         ]
-      }
+      },
+      "published_date": "2026-12-25"
     },
     {
       "priority": 7,

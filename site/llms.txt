@@ -17,7 +17,7 @@ Specifications verified as of 2026-12-24:
 - [Pereska Homepage](https://pereska.app/): Product showcase, interactive Cactus Soil Grit Calculator, interactive Rot vs. Corking 3-Step Triage Checker, pricing, and FAQ.
 - [Pereska Blog](https://pereska.app/blog/): Ongoing cactus diagnosis, lookalike ID, and grower field notes (RSS: https://pereska.app/blog/feed.xml).
 - [Guides Index](https://pereska.app/guides/): Core botanical field library for cactus growers.
-- [Full Reference (llms-full.txt)](https://pereska.app/llms-full.txt): Complete product reference and full Markdown archive of all 8 guides and 3 blog posts.
+- [Full Reference (llms-full.txt)](https://pereska.app/llms-full.txt): Complete product reference and full Markdown archive of all 8 guides and 5 blog posts.
 - [Privacy Policy](https://www.novarights.com/privacy): Official privacy policy from Nova Rights LLC.
 - [Terms of Service](https://www.novarights.com/terms): Official terms of service from Nova Rights LLC.
 
@@ -33,5 +33,7 @@ Specifications verified as of 2026-12-24:
 
 ## Blog Posts
 - [White Spots on Cactus: How to Tell Scale, Mealybugs, Fungus, and Natural Markings Apart](https://pereska.app/blog/white-spots-on-cactus-scale-mealybugs-fungus/): Tell armored cactus scale, cottony mealybugs, damp-room mold, dried Euphorbia latex, and normal Astrophytum flecks apart with a safe two-swab bench test. (Markdown: https://pereska.app/blog/white-spots-on-cactus-scale-mealybugs-fungus.md)
+- [Is My Cactus Dying? How to Tell If Your Cactus Is Dead, Rotting, or Recoverable](https://pereska.app/blog/is-my-cactus-dying-dead-or-recoverable/): Wrinkled, brown, leaning, or soft? Run three fast physical checks to separate terminal rot from dormancy, woody corking, and dehydrated Christmas cacti. (Markdown: https://pereska.app/blog/is-my-cactus-dying-dead-or-recoverable.md)
+- [Is Christmas Cactus Toxic to Cats? Safe Cacti vs. Toxic Euphorbia Lookalikes](https://pereska.app/blog/is-cactus-toxic-to-cats-safe-cacti-vs-euphorbia/): True Christmas, Thanksgiving, and Easter cacti (Schlumbergera) are non-toxic to cats, while retail 'Assorted Cactus' pots often hide caustic Euphorbia lookalikes or glochid-covered Opuntia. (Markdown: https://pereska.app/blog/is-cactus-toxic-to-cats-safe-cacti-vs-euphorbia.md)
 - [How Often to Water a Cactus: The Wooden Skewer Soil-Check Method](https://pereska.app/blog/how-often-to-water-cactus-soil-check-method/): How to tell when a cactus actually needs water: on a bright windowsill, on a summer patio, in cool winter rest, or if it is a rainforest Christmas cactus. (Markdown: https://pereska.app/blog/how-often-to-water-cactus-soil-check-method.md)
 - [Cactus Turning Yellow? How to Diagnose the Cause and Save It](https://pereska.app/blog/cactus-turning-yellow-causes-rescue/): Test firmness, probe the root zone, and confirm the genus before acting: how to separate mushy basal rot from firm sunscald, nutrient fade, and prickly pear or Christmas cactus mix-ups. (Markdown: https://pereska.app/blog/cactus-turning-yellow-causes-rescue.md)
