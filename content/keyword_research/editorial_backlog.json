@@ -150,6 +150,87 @@
     },
     {
       "priority": 6,
+      "status": "queued",
+      "slug": "christmas-cactus-care-watering-light-blooming",
+      "category": "Seasonal Care",
+      "target_pereska_feature": "Specialist Cactus & Epiphyte ID (tell Schlumbergera truncata vs. S. bridgesii apart) + Epiphyte Soil-Check Care Calendar",
+      "related_guide_slugs": [
+        "cactus-soil-mix-grit-ratio",
+        "cactus-winter-dormancy-watering"
+      ],
+      "keyword_evidence": {
+        "source": "Google Keyword Planner (US, English)",
+        "captured_date": "2026-12-27",
+        "primary_keyword": "christmas cactus care",
+        "avg_monthly_searches": "10K-100K",
+        "competition": "Low",
+        "competition_index": 15,
+        "yoy_change": "+900% on 'christmas cactus care in winter' & +99,900% seasonal peak on 'christmas cactus watering guide'",
+        "cpc_low_usd": "0.03",
+        "cpc_high_usd": "0.07",
+        "secondary_keywords": [
+          "christmas cactus care in winter (10-100/mo, Medium idx 35, +900% YoY)",
+          "winter cactus care (100-1K/mo, Medium idx 37, $0.03-$0.07 CPC)",
+          "holiday cactus varieties (1K-10K/mo)"
+        ]
+      }
+    },
+    {
+      "priority": 7,
+      "status": "queued",
+      "slug": "cactus-turning-brown-from-bottom-causes-fix",
+      "category": "Cactus Doctor",
+      "target_pereska_feature": "Multi-Photo Cactus Doctor (Day 1 vs. Day 7 basal browning check + watering log triage for corking vs. rot)",
+      "related_guide_slugs": [
+        "cactus-corking-vs-rot",
+        "cactus-soil-mix-grit-ratio"
+      ],
+      "keyword_evidence": {
+        "source": "Google Keyword Planner (US, English)",
+        "captured_date": "2026-12-25",
+        "primary_keyword": "cactus turning brown from bottom",
+        "avg_monthly_searches": "100-1K (GKP mid: 500)",
+        "competition": "Low",
+        "competition_index": 1,
+        "yoy_change": "+900%",
+        "cpc_low_usd": "0.05",
+        "cpc_high_usd": "2.92",
+        "secondary_keywords": [
+          "cactus turning brown (100-1K/mo, Low idx 7, $0.05-$2.92 CPC)",
+          "old man cactus turning brown (100-1K/mo, Low idx 2)",
+          "moon cactus top turning brown (100-1K/mo, Low idx 2)"
+        ]
+      }
+    },
+    {
+      "priority": 8,
+      "status": "queued",
+      "slug": "prickly-pear-cactus-care-indoor-and-outdoor",
+      "category": "Seasonal Care",
+      "target_pereska_feature": "Specialist Opuntia ID (top-3 scanned genus in Pereska) + Handling/Glochid Safety Alerts + Soil-Check Reminders",
+      "related_guide_slugs": [
+        "cactus-soil-mix-grit-ratio",
+        "types-of-cactus-identification-guide"
+      ],
+      "keyword_evidence": {
+        "source": "Google Keyword Planner (US, English)",
+        "captured_date": "2026-12-27",
+        "primary_keyword": "prickly pear care",
+        "avg_monthly_searches": "1K-10K",
+        "competition": "Low",
+        "competition_index": 8,
+        "yoy_change": "+900% on 'how to grow prickly pear cactus from pad'",
+        "cpc_low_usd": "0.02",
+        "cpc_high_usd": "0.63",
+        "secondary_keywords": [
+          "how to propagate a prickly pear cactus (1K-10K/mo, Low idx 3, $0.01-$0.09 CPC)",
+          "how to grow prickly pear cactus from pad (100-1K/mo, Low idx 8, +900% YoY)",
+          "prickly pear cactus turning yellow (100-1K/mo, Low idx 1)"
+        ]
+      }
+    },
+    {
+      "priority": 9,
       "status": "published",
       "slug": "is-cactus-toxic-to-cats-safe-cacti-vs-euphorbia",
       "category": "Botanical ID",
@@ -177,7 +258,7 @@
       "published_date": "2026-12-25"
     },
     {
-      "priority": 7,
+      "priority": 10,
       "status": "queued",
       "slug": "how-to-repot-a-cactus-without-root-rot",
       "category": "Seasonal Care",
@@ -204,7 +285,7 @@
       }
     },
     {
-      "priority": 8,
+      "priority": 11,
       "status": "queued",
       "slug": "how-to-propagate-cactus-cuttings-and-pups",
       "category": "Rescue & Rehab",
@@ -232,7 +313,7 @@
       }
     },
     {
-      "priority": 9,
+      "priority": 12,
       "status": "queued",
       "slug": "cactus-sunburn-identification-and-recovery",
       "category": "Cactus Doctor",
@@ -258,7 +339,7 @@
       }
     },
     {
-      "priority": 10,
+      "priority": 13,
       "status": "queued",
       "slug": "wrinkled-cactus-thirsty-or-rotting-roots",
       "category": "Cactus Doctor",
@@ -285,7 +366,7 @@
       }
     },
     {
-      "priority": 11,
+      "priority": 14,
       "status": "queued",
       "slug": "how-to-identify-your-cactus-species-from-a-photo",
       "category": "Botanical ID",
@@ -312,7 +393,7 @@
       }
     },
     {
-      "priority": 12,
+      "priority": 15,
       "status": "queued",
       "slug": "how-to-propagate-christmas-cactus-cuttings",
       "category": "Seasonal Care",
@@ -338,68 +419,14 @@
       }
     },
     {
-      "priority": 13,
-      "status": "queued",
-      "slug": "christmas-cactus-care-watering-light-blooming",
-      "category": "Seasonal Care",
-      "target_pereska_feature": "Specialist Cactus & Epiphyte ID (tell Schlumbergera truncata vs. S. bridgesii apart) + Epiphyte Soil-Check Care Calendar",
-      "related_guide_slugs": [
-        "cactus-soil-mix-grit-ratio",
-        "cactus-winter-dormancy-watering"
-      ],
-      "keyword_evidence": {
-        "source": "Google Keyword Planner (US, English)",
-        "captured_date": "2026-12-27",
-        "primary_keyword": "christmas cactus care",
-        "avg_monthly_searches": "10K-100K",
-        "competition": "Low",
-        "competition_index": 15,
-        "yoy_change": "+900% on 'christmas cactus care in winter' & +99,900% seasonal peak on 'christmas cactus watering guide'",
-        "cpc_low_usd": "0.03",
-        "cpc_high_usd": "0.07",
-        "secondary_keywords": [
-          "christmas cactus care in winter (10-100/mo, Medium idx 35, +900% YoY)",
-          "winter cactus care (100-1K/mo, Medium idx 37, $0.03-$0.07 CPC)",
-          "holiday cactus varieties (1K-10K/mo)"
-        ]
-      }
-    },
-    {
-      "priority": 14,
-      "status": "queued",
-      "slug": "prickly-pear-cactus-care-indoor-and-outdoor",
-      "category": "Seasonal Care",
-      "target_pereska_feature": "Specialist Opuntia ID (top-3 scanned genus in Pereska) + Handling/Glochid Safety Alerts + Soil-Check Reminders",
-      "related_guide_slugs": [
-        "cactus-soil-mix-grit-ratio",
-        "cactus-winter-dormancy-watering"
-      ],
-      "keyword_evidence": {
-        "source": "Google Keyword Planner (US, English)",
-        "captured_date": "2026-12-27",
-        "primary_keyword": "prickly pear care",
-        "avg_monthly_searches": "1K-10K",
-        "competition": "Low",
-        "competition_index": 8,
-        "yoy_change": "+900% on 'how to grow prickly pear cactus from pad'",
-        "cpc_low_usd": "0.02",
-        "cpc_high_usd": "0.63",
-        "secondary_keywords": [
-          "how to propagate a prickly pear cactus (1K-10K/mo, Low idx 3, $0.01-$0.09 CPC)",
-          "how to grow prickly pear cactus from pad (100-1K/mo, Low idx 8, +900% YoY)",
-          "prickly pear cactus turning yellow (100-1K/mo, Low idx 1)"
-        ]
-      }
-    },
-    {
-      "priority": 15,
+      "priority": 16,
       "status": "queued",
       "slug": "moon-cactus-care-and-grafted-cactus-lifespan",
       "category": "Rare & Collector",
       "target_pereska_feature": "Grafted Specimen ID (Gymnocalycium mihanovichii scion + Hylocereus rootstock) + Multi-Photo Doctor graft-union checks",
       "related_guide_slugs": [
         "remove-glued-straw-flower-moon-cactus",
-        "crested-vs-monstrose-cactus"
+        "rare-cactus-guide-rarity-tiers-value"
       ],
       "keyword_evidence": {
         "source": "Google Keyword Planner (US, English)",
@@ -419,29 +446,29 @@
       }
     },
     {
-      "priority": 16,
+      "priority": 17,
       "status": "queued",
-      "slug": "best-cactus-identifier-apps-compared",
+      "slug": "peruvian-apple-cactus-care-watering-indoor-guide",
       "category": "Botanical ID",
-      "target_pereska_feature": "Specialist Cactus & Succulent AI (2,000+ species, Strong/Possible match + Close Matches, Euphorbia sap alerts, 4-tier Rarity & Appraisal Cards, Multi-Photo Cactus Doctor, free CSV export)",
+      "target_pereska_feature": "Specialist Columnar ID (#1 most scanned species in Pereska: Cereus repandus vs. San Pedro & Euphorbia trigona) + Soil-Check Care Calendar",
       "related_guide_slugs": [
-        "euphorbia-vs-cactus",
-        "san-pedro-vs-peruvian-torch-lookalikes"
+        "san-pedro-vs-peruvian-torch-lookalikes",
+        "types-of-cactus-identification-guide"
       ],
       "keyword_evidence": {
         "source": "Google Keyword Planner (US, English)",
         "captured_date": "2026-12-25",
-        "primary_keyword": "cactus identifier",
-        "avg_monthly_searches": "100-1K (GKP mid: 500)",
+        "primary_keyword": "peruvian apple cactus indoor",
+        "avg_monthly_searches": "10-100 (GKP mid: 50) + Mixpanel #1 most scanned Pereska species",
         "competition": "Low",
-        "competition_index": 18,
+        "competition_index": 10,
         "yoy_change": "0%",
-        "cpc_low_usd": "0.70",
-        "cpc_high_usd": "1.97",
+        "cpc_low_usd": "0.00",
+        "cpc_high_usd": "0.00",
         "secondary_keywords": [
-          "identify cactus (100-1K/mo, Medium idx 43, $0.49-$1.78 CPC)",
-          "identifying cactus plants (100-1K/mo, Medium idx 43)",
-          "identifying cactus varieties (10-100/mo, Low idx 17)"
+          "how often to water peruvian apple cactus (10-100/mo, Low idx 0)",
+          "peruvian apple cactus turning yellow (10-100/mo, Low idx 0)",
+          "how to grow cereus cactus (10-100/mo, Low idx 0)"
         ]
       }
     }

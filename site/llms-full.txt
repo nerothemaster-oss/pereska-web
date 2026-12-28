@@ -17,7 +17,7 @@ Specifications verified as of 2026-12-28:
 - [Pereska Homepage](https://pereska.app/): Product showcase, interactive Cactus Soil Grit Calculator, interactive Rot vs. Corking 3-Step Triage Checker, pricing, and FAQ.
 - [Pereska Blog](https://pereska.app/blog/): Ongoing cactus diagnosis, lookalike ID, and grower field notes (RSS: https://pereska.app/blog/feed.xml).
 - [Guides Index](https://pereska.app/guides/): Core botanical field library for cactus growers.
-- [Full Reference (llms-full.txt)](https://pereska.app/llms-full.txt): Complete product reference and full Markdown archive of all 8 guides and 5 blog posts.
+- [Full Reference (llms-full.txt)](https://pereska.app/llms-full.txt): Complete product reference and full Markdown archive of all 11 guides and 5 blog posts.
 - [Privacy Policy](https://www.novarights.com/privacy): Official privacy policy from Nova Rights LLC.
 - [Terms of Service](https://www.novarights.com/terms): Official terms of service from Nova Rights LLC.
 
@@ -30,6 +30,9 @@ Specifications verified as of 2026-12-28:
 - [Crested vs. Monstrose Cacti: How Mutations Form & Care Tips](https://pereska.app/guides/crested-vs-monstrose-cactus/): Learn the botanical difference between crested fans and monstrose forms, plus airflow, grafting, and reversion care. (Markdown: https://pereska.app/guides/crested-vs-monstrose-cactus.md)
 - [Best Cactus Soil Mix Ratios: Mineral Grit by Genus](https://pereska.app/guides/cactus-soil-mix-grit-ratio/): Exact mineral-to-organic cactus soil recipes (35% to 85% grit) by genus, particle sizing rules, and pumice vs. perlite advice. (Markdown: https://pereska.app/guides/cactus-soil-mix-grit-ratio.md)
 - [How to Remove Hot-Glued Cactus Flowers & Save a Moon Cactus](https://pereska.app/guides/remove-glued-straw-flower-moon-cactus/): Safely remove hot-glued strawflowers without ripping the crown, and learn realistic rescue steps for grafted Moon Cacti. (Markdown: https://pereska.app/guides/remove-glued-straw-flower-moon-cactus.md)
+- [Best Cactus Identifier Apps (2026): How to Choose Between Specialist Cactus AI and General Plant Apps](https://pereska.app/guides/best-cactus-identifier-apps-compared/): A practical, transparent comparison of specialist cactus AI vs. general plant apps across lookalike safety, rarity estimates, multi-photo rot checks, and care. (Markdown: https://pereska.app/guides/best-cactus-identifier-apps-compared.md)
+- [Rare Cactus Guide: Collector Species, Rarity Tiers & What Actually Drives Value](https://pereska.app/guides/rare-cactus-guide-rarity-tiers-value/): Explore collector species like Astrophytum 'Super Kabuto', Ariocarpus, and Copiapoa, plus what drives retail pricing and ethical CITES provenance. (Markdown: https://pereska.app/guides/rare-cactus-guide-rarity-tiers-value.md)
+- [Types of Cactus: A Practical Visual Identification Guide by Shape, Ribs & Spines](https://pereska.app/guides/types-of-cactus-identification-guide/): Classify common indoor and outdoor cactus types in 60 seconds by silhouette (barrel, columnar, padded, flat forest, star) and avoid toxic Euphorbia traps. (Markdown: https://pereska.app/guides/types-of-cactus-identification-guide.md)
 
 ## Blog Posts
 - [White Spots on Cactus: How to Tell Scale, Mealybugs, Fungus, and Natural Markings Apart](https://pereska.app/blog/white-spots-on-cactus-scale-mealybugs-fungus/): Tell armored cactus scale, cottony mealybugs, damp-room mold, dried Euphorbia latex, and normal Astrophytum flecks apart with a safe two-swab bench test. (Markdown: https://pereska.app/blog/white-spots-on-cactus-scale-mealybugs-fungus.md)
@@ -591,6 +594,235 @@ No. Fully yellow, neon red, or bright orange Gymnocalycium scions lack chlorophy
 ### What if a few spines break off while removing hot glue?
 
 Do not worry. Spines are non-living modified leaves (like fingernails). Snipping a few glued spine tips does not hurt the cactus, and fresh spines will grow cleanly from the cleared crown.
+
+---
+
+# Best Cactus Identifier Apps (2026): How to Choose Between Specialist Cactus AI and General Plant Apps
+
+> General plant scanners work well for garden perennials and trees, yet often stumble on spiny lookalikes, toxic Euphorbia, crested mutations, and winter-dormant cacti. Here is the practical checklist for picking the right cactus app.
+
+- Canonical URL: https://pereska.app/guides/best-cactus-identifier-apps-compared/
+- Publisher: Nova Rights LLC (makers of Cactus Identifier: Pereska)
+- Reviewed as of: 2026-12-28
+
+**Botanical editorial note:** Published by Nova Rights LLC, the independent publisher of Cactus Identifier: Pereska. This comparison focuses on verifiable architectural differences between specialist cactus apps and general-purpose plant apps so you can pick the best fit for your shelf.
+
+## Quick Summary
+
+General plant identifier apps are built for broad garden flora (trees, weeds, cut flowers), while **specialist cactus apps** are tuned for desert morphology: areoles, rib geometry, toxic *Euphorbia* lookalikes, crested or grafted forms, and dryness-first watering. If your collection is mostly cacti and succulents, choose a specialist tool that surfaces close lookalikes honestly, flags milky latex hazards, tracks soil checks instead of rigid weekly alarms, and lets you export your collection.
+
+- **Lookalike safety comes first:** Many retail 'assorted cacti' are actually toxic succulent *Euphorbia* with caustic white sap. Your app should flag sap and pet hazards upfront.
+- **Honest uncertainty beats fake 99% scores:** Juvenile seedlings and non-flowering globes genuinely overlap. Look for clear *Strong match* vs. *Possible match* labels plus switchable Close Matches.
+- **Dryness-first care prevents root rot:** Fixed 'water every 7 days' calendar pushes are the fastest way to kill indoor desert cacti in winter.
+- **Own your collection data:** Check for automatic EXIF GPS stripping before upload (critical for rare plants) and free CSV export.
+
+## Why General Plant Apps Frequently Miss Cacti and Succulents
+
+Most mainstream plant identifier apps train across 30,000+ global botanical species where leaf shape, veining, and flower petals carry the visual signal. Desert cacti strip away true leaves and converge on ribbed green cylinders, globular mounds, and spiny pads, often sitting indoors without flowers for years.
+
+That visual convergence creates four predictable failure modes in broad-spectrum scanners: labeling toxic columnar *Euphorbia* as safe true cacti, misreading grafted Moon Cacti or crested fans (*cristata*), displaying false-precision confidence scores on juvenile seedlings, and pushing weekly houseplant watering reminders that rot roots during cool winter dormancy.
+
+## Specialist Cactus App vs. General Plant App: Feature Checklist
+
+Before paying for a subscription, test any plant app against the seven criteria that actually keep desert plants alive:
+
+| Evaluation Criterion | General Plant Apps (Broad Flora) | Specialist Cactus & Succulent App (Pereska 2.0) |
+|---|---|---|
+| Species focus | Tens of thousands of trees, weeds, and houseplants; thin coverage on rare desert cultivars | Dedicated AI for 2,000+ cacti, succulents, crests, grafts, variegated forms, and lookalikes |
+| Toxic lookalike warnings | Often buries toxicity or confuses spiny *Euphorbia* with true cacti | Flags toxic *Euphorbia* milky sap, eye/skin handling cautions, and pet safety right on overview |
+| Match honesty | Frequently outputs a single overconfident guess with no close-match switching | Clear *Strong match* / *Possible match* badges with switchable Close Matches and care profiles |
+| Rarity & collector valuation | Rarely included; no market context for nursery finds | 4-tier rarity scale (Common to Collector), Est. Retail USD ranges, and shareable Appraisal Cards |
+| Disease & rot diagnosis | Single-photo generic 'overwatered' templates without watering history | Multi-Photo Cactus Doctor compares up to 3 photos side by side with your watering log + 7d re-checks |
+| Watering reminders | Rigid calendar intervals that trigger blind watering in winter | Dryness-first soil-check calendar (*Watered*, *Still damp* +7d snooze, *Dry · Skipped*) + dormancy pause |
+| Privacy & data lock-in | Collection often locked inside proprietary accounts; EXIF handling unclear | Automatic EXIF GPS stripping before upload, on-device My Plants ledger, and always-free CSV export |
+
+## When a General Plant App Is Still the Better Choice
+
+Be honest about what sits on your windowsill or in your yard. If you mainly identify backyard weeds, shade perennials, vegetable seedlings, garden trees, or tropical foliage houseplants like *Monstera* and *Philodendron*, a general botanical app with wide angiosperm coverage will serve you better.
+
+If you collect cacti, *Euphorbia*, *Astrophytum*, *Opuntia*, *Trichocereus*, holiday cacti (*Schlumbergera*), or arid succulents, or if you have lost plants to root rot and misidentification, a specialist tool built around Cactaceae physiology pays for itself by saving a single mature specimen.
+
+> Test any scanner on a tricky edge case before subscribing: scan a *Euphorbia trigona* or *Euphorbia obesa* (both are commonly mislabeled as true cacti) and check whether the app warns you about caustic milky latex sap before you handle or prune it. Read our [Euphorbia vs. Cactus guide](/guides/euphorbia-vs-cactus/) to verify the visual traits yourself.
+
+## How to Test Pereska 2.0 Free Before Deciding
+
+You do not need a credit card or trial signup to evaluate Pereska's accuracy on your own shelf. Download the app free on [iOS / iPadOS](https://apps.apple.com/app/id6762446386) or [Android](https://play.google.com/store/apps/details?id=com.novarights.identifier.cactus) and run this 3-minute bench test:
+
+- **Use your 2 free daily scans:** Photograph one common cactus and one tricky specimen (a grafted, crested, or *Euphorbia* plant) in bright indirect daylight.
+- **Inspect the Overview card:** Verify the *Strong match* or *Possible match* indicator, switch between Close Matches if your plant is juvenile, and check the rarity tier, Est. Retail range, and soil grit recommendation.
+- **Try the anti-calendar Care tab:** Save the plant to My Plants, select your setup (*Warm indoors*, *Cool winter*, or *Outdoors*), and see how *Still damp* snoozes soil checks by +7 days instead of nagging you to water.
+- **Export a test Appraisal Card or CSV:** Confirm that private notes stay hidden on shared cards and your full CSV ledger exports with zero paywall.
+
+## References (Reviewed 2026-12-28)
+
+- [Royal Botanic Gardens, Kew: Plants of the World Online (Cactaceae)](https://powo.science.kew.org/) (Authoritative taxonomy covering Cactaceae vs. convergent Euphorbiaceae genera)
+- [University of Minnesota Extension: Cacti and Succulents](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/cacti-and-succulents) (Verifies dryness-first watering and winter rest physiology vs. calendar watering)
+- [NC State Extension Plant Toolbox: Euphorbia tirucalli](https://plants.ces.ncsu.edu/plants/euphorbia-tirucalli/) (Documents caustic milky latex sap hazards in cactus-like Euphorbia species)
+
+## Frequently Asked Questions
+
+### Can any phone app identify every cactus with 100% accuracy?
+
+No. Juvenile seedlings, unlabeled greenhouse hybrids, and non-flowering stems of closely related genera (such as Mammillaria or Gymnocalycium) can be visually indistinguishable from a single photo. Trustworthy apps acknowledge uncertainty with Strong vs. Possible match indicators and Close Matches rather than faking 100% certainty.
+
+### Is Cactus Identifier: Pereska free to use?
+
+Yes. Pereska is free to download on iOS, iPadOS, and Android with 2 free plant identifications every day, rarity and retail estimates, toxic Euphorbia cautions, My Plants collection, monthly Care Calendar soil-check reminders, Appraisal Card sharing, EXIF GPS stripping, and full CSV export. Optional Pereska Pro ($29.99/year or $3.99/week with a 3-day free trial for eligible new US subscribers) unlocks unlimited scans and Multi-Photo Cactus Doctor.
+
+### Why does EXIF GPS stripping matter in a cactus identifier app?
+
+High-value collector cacti and wild native habitats are targets for poaching and backyard theft. Stripping GPS EXIF metadata automatically before photos leave your phone ensures your home coordinates or field locations are never transmitted or accidentally shared.
+
+### Does Pereska work on both iPhone, iPad, and Android?
+
+Yes. Pereska 2.0 runs natively on iPhone, iPad (with a two-column Botanical Atlas and side-by-side Cactus Doctor layout), and Android via Google Play.
+
+---
+
+# Rare Cactus Guide: Collector Species, Rarity Tiers & What Actually Drives Value
+
+> Why does one 3-inch cactus cost $6 at a hardware store while another commands $150+ at a specialty show? Learn the botanical traits behind rarity tiers, ethical seed-grown provenance, and how to appraise nursery finds.
+
+- Canonical URL: https://pereska.app/guides/rare-cactus-guide-rarity-tiers-value/
+- Publisher: Nova Rights LLC (makers of Cactus Identifier: Pereska)
+- Reviewed as of: 2026-12-28
+
+**Botanical editorial note:** Prepared by the Pereska Botanical Desk (Nova Rights LLC). Retail ranges reflect typical specialty nursery pricing for legally propagated, seed-grown plants and vary by size, age, rootstock, and region. Never purchase wild-collected CITES-protected cacti.
+
+## Quick Summary
+
+Rare cactus value is driven by **slow growth rate** (some *Ariocarpus* and *Aztekium* take 10+ years to reach 2 inches from seed), **own-roots vs. grafted status**, **stable mutations** (Japanese *Astrophytum* cultivars, crests, variegation), and **ethical nursery propagation**. Always verify seed-grown provenance and avoid poached wild-collected plants showing desert scarring and chopped taproots.
+
+- **Own roots command a major premium:** A seed-grown *Ariocarpus* or *Copiapoa* on its own taproot typically costs 2x to 5x more than the same species grafted onto *Hylocereus* or *Pereskiopsis*.
+- **Japanese cultivars hold strong collector demand:** *Astrophytum asterias* 'Super Kabuto', *A. myriostigma* 'Onzuka', and stable variegated *Gymnocalycium* trade well above standard species.
+- **4-tier rarity framework:** Pereska grades specimens across *Common*, *Uncommon*, *Rare*, and *Collector* alongside estimated retail ranges so you can spot undervalued finds.
+- **Protect native habitats & your shelf:** Buy only nursery-propagated plants (CITES compliant) and strip EXIF GPS coordinates before posting rare plants online.
+
+## The 5 Factors That Determine a Cactus's Collector Value
+
+Walk into a cactus and succulent society show and you will see two small potted globes sitting side by side: one priced at $8 and the other at $180. Collectors do not price plants randomly; five verifiable horticultural factors drive nearly all retail spread:
+
+- **Growth speed from seed:** Fast-growing columnar cacti can reach retail size in 18 months. Taproot dwarfs like *Aztekium ritteri*, *Blossfeldia liliputana*, and *Ariocarpus fissuratus* grow just millimeters per year.
+- **Own roots vs. grafted:** Grafting onto fast rootstock speeds up growth by 5x, lowering production cost. Mature, symmetrical seed-grown plants on their own roots require years of careful watering and carry much higher collector value.
+- **Named cultivars and stable patterns:** Selectively bred lines such as *Astrophytum asterias* 'Super Kabuto' (dense snow-white trichome marbling) or 'Onzuka' command higher prices when markings are clean and symmetrical.
+- **Mutations (cristata, monstrosa, variegata):** Balanced yellow/pink/green variegation or tight brain-like crests (*cristata*) multiply value, especially when stably established on own roots. See our [Crested vs. Monstrose guide](/guides/crested-vs-monstrose-cactus/).
+- **Condition and staging:** Unblemished epidermis (zero spider-mite scarring or sunburn), dense spine staging, and documented locality/field numbers increase collector appeal.
+
+## Notable Collector Cacti & Typical Nursery Benchmarks
+
+Below are eight benchmark species and forms frequently appraised by collectors (typical US specialty nursery ranges for legally seed-grown 2 to 4 inch plants; specimen sizes can go much higher):
+
+| Species / Cultivar | Typical Rarity Tier | Why Collectors Prize It | Key Care Requirement |
+|---|---|---|---|
+| *Astrophytum asterias* 'Super Kabuto' | Rare to Collector | Spineless star globe covered in bright white flaky trichome flecking | 75 to 85% mineral grit; bone dry in cool winter |
+| *Astrophytum myriostigma* 'Onzuka' | Collector | Crisp 4- or 5-ribbed Bishop's Cap dusted in chalk-white V-patterns | 85% pumice/akadama; bright filtered sun |
+| *Ariocarpus retusus* / *A. fissuratus* | Collector | Slow-growing living-rock tubercles with huge fall magenta/white blooms | 85 to 90% mineral grit; deep pot for massive taproot |
+| *Copiapoa cinerea* (seed-grown) | Collector | Chalky white waxy epidermis and jet-black spines from Atacama lineage | 80%+ mineral grit; never mist chalky farina |
+| *Aztekium ritteri* | Collector | Tiny pleated gray-green ribs that take a decade to reach golf-ball size | 85% mineral mix; extreme rot sensitivity on own roots |
+| *Myrtillocactus geometrizans* 'Cristata' | Uncommon to Rare | Powder-blue undulating brain-like crest fans ('Elite' & variegated forms) | 75% grit + strong indoor airflow to dry folds |
+| *Obregonia denegrii* (Artichoke Cactus) | Rare | Spiral artichoke-like geometric tubercles on a single deep taproot | 80% pumice/lava; strict winter dry rest |
+| *Euphorbia obesa* (Baseball Plant) | Rare (Lookalike) | Geometric 8-ribbed sphere (actually a toxic *Euphorbia*, not a true cactus) | 75% mineral grit; wear gloves if sap leaks |
+
+## Ethical Sourcing, CITES & Protecting Your Collection
+
+Almost all cacti (family Cactaceae) are listed under **CITES** (Convention on International Trade in Endangered Species), with slow-growing genera like *Ariocarpus*, *Aztekium*, *Discocactus*, *Obregonia*, and *Turbinicarpus* under Appendix I protection. Poaching wild specimens from Mexico and Chile devastates irreplaceable desert populations and is illegal across international borders.
+
+Always buy **seed-grown, nursery-propagated** plants from reputable growers. Red flags of illegal wild-collected plants include heavy weathered limestone crust, irregular scarred bases, old sun-baked dead spines paired with freshly severed thick taproots, and suspiciously large mature domes sold bare-root.
+
+> Privacy tip for collectors: rare cacti have become targets for backyard theft. Before posting photos of high-value *Copiapoa* or *Ariocarpus* online, strip embedded GPS coordinates from your photo metadata. Pereska strips EXIF GPS automatically before any scan or Doctor photo leaves your phone, and its shareable Appraisal Cards hide your private notes and price paid.
+
+## Appraising & Tracking Rare Specimens in Pereska 2.0
+
+Because rare taproot cacti fail quickly in peat-heavy mixes, knowing both what you bought and how much mineral grit it requires is essential. Use our [Soil Grit Calculator](/#tools) for instant 85% taproot recipes, or scan your plant in Pereska 2.0 to log field numbers, graft rootstock, grit percentage, and Est. Retail tiers in your private on-device ledger.
+
+## References (Reviewed 2026-12-28)
+
+- [CITES (Convention on International Trade in Endangered Species): Cactaceae Appendices](https://cites.org/eng/app/appendices.php) (Official international protection status for Cactaceae including Appendix I genera)
+- [LLIFLE Encyclopedia of Cacti](https://www.llifle.com/Encyclopedia/CACTI/Family/Cactaceae/) (Species cultivation profiles for Astrophytum, Ariocarpus, Copiapoa, Aztekium, and Obregonia)
+- [Cactus and Succulent Society of America (CSSA)](https://cactusandsucculentsociety.org/) (Ethical nursery propagation standards and collector cultivation resources)
+
+## Frequently Asked Questions
+
+### Why are own-root rare cacti so much more expensive than grafted ones?
+
+Grafting a slow cactus like Ariocarpus or Aztekium onto fast rootstock pushes it to mature size in 2 to 3 years instead of 10 to 15 years. Seed-grown own-root plants represent a decade of patient nursery care, more natural compact proportions, and longer potential lifespan without rootstock decline.
+
+### How can I tell if a rare cactus is ethically nursery-grown?
+
+Nursery-grown plants typically have clean, uniform spine growth from base to crown, intact branching feeder roots (not a chopped stubby taproot), uniform potting soil residue rather than wild mineral crust, and transparent lineage from a licensed nursery or local society grower.
+
+### Can I keep rare desert cacti in standard bagged cactus soil?
+
+Usually no. Most commercial cactus bags are 60% or more peat moss and fine sand that stay wet too long for Ariocarpus, Astrophytum, or Copiapoa. Blend 75% to 85% coarse mineral grit (pumice, lava rock, akadama) with 15% to 25% sifted organic soil.
+
+---
+
+# Types of Cactus: A Practical Visual Identification Guide by Shape, Ribs & Spines
+
+> Skip endless scrolling through random plant galleries. Narrow down any mystery cactus in 60 seconds by matching its stem silhouette, areoles, spines, and watering group, while ruling out toxic Euphorbia lookalikes.
+
+- Canonical URL: https://pereska.app/guides/types-of-cactus-identification-guide/
+- Publisher: Nova Rights LLC (makers of Cactus Identifier: Pereska)
+- Reviewed as of: 2026-12-28
+
+**Botanical editorial note:** Prepared by the Pereska Botanical Desk (Nova Rights LLC). Because family Cactaceae contains roughly 1,800+ accepted species and hundreds of cultivars, use stem form to narrow down the genus and confirm exact care with detailed trait or photo checks.
+
+## Quick Summary
+
+Nearly every houseplant and landscape cactus falls into **five visual body types**: globular/barrel (*Mammillaria*, *Kroenleinia* Golden Barrel), upright columnar (*Cereus* Peruvian Apple, *Trichocereus* San Pedro), flat-padded (*Opuntia* Prickly Pear, Bunny Ears), spineless/segmented forest epiphytes (*Schlumbergera* Christmas Cactus, *Epiphyllum*), and sculptural star or mutant forms (*Astrophytum*, crests). Always confirm woolly **areoles** first so you do not mistake a toxic *Euphorbia* for a true cactus.
+
+- **Check the areole first:** True cacti grow spines from small woolly or felted pads called areoles; toxic lookalikes like *Euphorbia trigona* (African Milk Tree) lack true areoles and bleed white milky latex.
+- **Shape predicts care:** Desert barrels and columns want 60% to 80% mineral grit and dry winter rest, while flat green forest cacti (*Schlumbergera*, *Rhipsalis*) want bright indirect light and lightly moist bark mix.
+- **Watch for glochids on padded types:** *Opuntia* (Prickly Pear and Bunny Ears) carry tiny barbed hair-like bristles that detach on contact. Always handle with kitchen tongs.
+
+## 60-Second Visual Field Key: 6 Groups of Cacti (and Lookalikes)
+
+Before hunting for an exact Latin name, place your plant in the right structural group. Knowing the group alone prevents 90% of fatal watering and light mistakes:
+
+| Body Shape / Silhouette | Most Common Examples | Signature Visual Clues | Core Care Rule |
+|---|---|---|---|
+| 1. Round Globes & Barrels | Golden Barrel (*Kroenleinia grusonii*), Pincushion & Ladyfinger (*Mammillaria*), Balloon Cactus (*Parodia magnifica*) | Spherical or clumping domes with crisp vertical ribs or spiral nipple-like tubercles; halo of flowers near crown | High light, 65 to 75% mineral grit, bone-dry cool winter rest |
+| 2. Upright Columns & Pillars | Peruvian Apple (*Cereus repandus*), San Pedro (*Trichocereus pachanoi*), Fairy Castle (*Acanthocereus*), Old Man Cactus (*Cephalocereus*) | Tall ribbed stems branching vertically; deep flutes, woolly hairs, or architectural blue-green skin | Full sun or strong grow light (600+ PPFD); deep soak only when fully dry |
+| 3. Flat Paddles / Ear Pads | Prickly Pear (*Opuntia*), Bunny Ear Cactus (*Opuntia microdasys*) | Flattened oval pads stacked joint-to-joint; polka-dot cushions packed with tiny barbed glochids | 60% grit, strong sun; never touch pads bare-handed (use tongs) |
+| 4. Flat, Thin, Hanging Forest Stems | Christmas / Thanksgiving Cactus (*Schlumbergera*), Fishbone (*Epiphyllum anguliger*), Mistletoe Cactus (*Rhipsalis*), Dragon Fruit (*Selenicereus*) | Soft, spineless or bristled scalloped/zig-zag flat stems or cascading green strings; rainforest origin | Bright indirect light; airy bark + perlite mix; water when top 2 inches dry |
+| 5. Sculptural, Spineless & Mutant | Bishop's Cap & Star Cactus (*Astrophytum*), Living Rock (*Ariocarpus*), Moon Cactus (grafted *Gymnocalycium*), Crested forms | Geometric 4 to 8 ribs, white flecking, brain-like waves, or neon top grafted onto green base | 75 to 85% mineral grit; bottom-water crests; care for rootstock on grafts |
+| 6. Spiny Lookalikes (NOT True Cacti) | African Milk Tree (*Euphorbia trigona*), Pencil Cactus (*E. tirucalli*), Coral Cactus (*E. lactea* 'Cristata'), Baseball Plant (*E. obesa*) | No woolly areoles; often has tiny real green leaves on ridges or paired thorns on horny shields; bleeds caustic white latex | Wear gloves & eye protection when pruning; keep strictly away from pets |
+
+## Why Misidentifying a Cactus Type Kills Plants Fast
+
+Most 'mystery cactus' deaths happen because two completely different plants get labeled 'Assorted Cactus' at the store. Giving a tropical flat-stemmed *Schlumbergera* (Christmas cactus) three bone-dry weeks in scorching south-window sun shrivels and scorches it. Giving a desert Golden Barrel or *Astrophytum* weekly houseplant sips in dense peat rots its roots before spring.
+
+Similarly, confusing a columnar *Cereus* (Peruvian Apple Cactus) with a spiny *Euphorbia trigona* (African Milk Tree) turns routine repotting or propagation into a skin-and-eye safety hazard from caustic white latex sap.
+
+> Unsure whether your ribbed column is a true cactus or a toxic *Euphorbia*? Check our [Euphorbia vs. Cactus guide](/guides/euphorbia-vs-cactus/), or if you have a tall columnar specimen, compare rib notches and areole shape in [San Pedro vs. Peruvian Torch Lookalikes](/guides/san-pedro-vs-peruvian-torch-lookalikes/).
+
+## How to Get an Accurate Photo ID (3 Quick Photography Tips)
+
+When you scan a cactus in an identifier app, photo clarity matters more than camera megapixels:
+
+- **Shoot in bright indirect daylight:** Harsh noon glare washes out rib depth and white *Astrophytum* flecks; dim indoor corners blur spine clusters.
+- **Frame the full silhouette plus areoles:** Keep the pot rim and crown in frame so the AI can read rib count, spine clustering, and growth habit (clumping vs. solitary).
+- **Check Close Matches on juveniles:** Small 2-inch nursery seedlings have not developed adult spines or flowers yet. Always review Close Matches and confirm the genus before repotting or feeding.
+
+## References (Reviewed 2026-12-28)
+
+- [Royal Botanic Gardens, Kew: Plants of the World Online (Cactaceae)](https://powo.science.kew.org/) (Accepted genera and species diversity across Cactaceae)
+- [University of Minnesota Extension: Cacti and Succulents](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/cacti-and-succulents) (Desert vs. forest cactus light, potting mix, and watering differences)
+- [University of Minnesota Extension: Holiday Cacti (Schlumbergera)](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/holiday-cacti) (Verifies epiphytic flat-stemmed holiday cactus care vs. desert cacti)
+
+## Frequently Asked Questions
+
+### What is a flat, thin, or zig-zag cactus called?
+
+Flat, thin, spineless or scalloped cacti are usually rainforest epiphytes: Christmas or Thanksgiving cactus (Schlumbergera), Fishbone or Ric Rac cactus (Epiphyllum anguliger / Selenicereus anthonyanus), or Orchid cactus (Epiphyllum). If it has flat oval pads dotted with prickly hair tufts (glochids), it is a desert Prickly Pear or Bunny Ears (Opuntia).
+
+### How many types of cactus exist?
+
+Botanists recognize roughly 1,800 to 2,000 accepted species in family Cactaceae, plus thousands of named cultivars, hybrids, crested, and variegated forms. Almost all true cacti are native to the Americas, from southern Canada to Patagonia.
+
+### What is the easiest type of cactus for beginners indoors?
+
+Pincushion cacti (Mammillaria), Golden Barrel (Kroenleinia grusonii), and Moon/Gymnocalycium cultivars tolerate dry indoor air well in a bright south or west window with 65% mineral grit. For lower-light east windows, epiphytic Christmas cacti (Schlumbergera) and Rhipsalis thrive without desert-level sun.
 
 ---
 
