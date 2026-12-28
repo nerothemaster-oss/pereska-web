@@ -122,7 +122,7 @@
     },
     {
       "priority": 5,
-      "status": "queued",
+      "status": "published",
       "slug": "cactus-root-rot-treatment-step-by-step",
       "category": "Rescue & Rehab",
       "target_pereska_feature": "Multi-Photo Cactus Doctor (vascular-ring check + 7-day callusing follow-up reminders)",
@@ -146,7 +146,8 @@
           "christmas cactus root rot (100-1K/mo, Low idx 5, $0.01-$1.60 CPC)",
           "pencil cactus root rot (100-1K/mo, Low idx 5)"
         ]
-      }
+      },
+      "published_date": "2026-12-28"
     },
     {
       "priority": 6,
