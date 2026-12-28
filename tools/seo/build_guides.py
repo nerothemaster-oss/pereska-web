@@ -470,6 +470,7 @@ def render_guide_html(
                 ),
             },
             "installUrl": product["install_url"],
+            "downloadUrl": product["play_store_url"],
             "url": f"{base_url}/",
             "image": f"{base_url}/assets/logo-dark-512.png",
             "publisher": {
@@ -620,6 +621,7 @@ def render_guide_html(
 <meta name="apple-itunes-app" content="app-id={product['app_id']}">
 <link rel="canonical" href="{canonical}">
 <link rel="alternate" type="text/markdown" href="{base_url}/guides/{slug}.md">
+<link rel="alternate" type="application/rss+xml" title="Pereska Blog RSS" href="{base_url}/blog/feed.xml">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta property="og:type" content="article">
@@ -815,6 +817,7 @@ def render_guides_hub(all_guides: List[Dict[str, Any]], product: Dict[str, Any])
 <meta name="theme-color" content="#071C12">
 <meta name="apple-itunes-app" content="app-id={product['app_id']}">
 <link rel="canonical" href="{canonical}">
+<link rel="alternate" type="application/rss+xml" title="Pereska Blog RSS" href="{base_url}/blog/feed.xml">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta property="og:type" content="website">
@@ -1021,11 +1024,24 @@ def main() -> int:
     (GUIDES_DIR / "index.html").write_text(render_guides_hub(all_guides, product), encoding="utf-8")
     print(f"Built /guides/index.html ({len(all_guides)} guides)")
 
-    write_sitemap(all_guides, product)
-    write_llms_files(all_guides, product)
-    write_headers(all_guides, product)
-    sync_homepage_guides(all_guides)
-    print("Updated sitemap.xml, llms.txt, llms-full.txt, _headers, homepage guides (robots.txt & _redirects untouched)")
+    blog_dir = ROOT / "content" / "blog"
+    has_blog = blog_dir.exists() and any(blog_dir.glob("*.json"))
+    if has_blog:
+        import sys
+        sys.path.insert(0, str(ROOT / "tools" / "blog"))
+        import build_blog as blog_mod
+        post_files = sorted(blog_dir.glob("*.json"))
+        all_posts = [json.loads(p.read_text(encoding="utf-8")) for p in post_files]
+        all_posts.sort(key=lambda p: (p.get("date_published", ""), p.get("slug", "")), reverse=True)
+        blog_mod.write_unified_seo_files(all_guides, all_posts, product)
+        sync_homepage_guides(all_guides)
+        print("Updated unified sitemap.xml, llms.txt, llms-full.txt, _headers (preserving blog posts), and homepage guides")
+    else:
+        write_sitemap(all_guides, product)
+        write_llms_files(all_guides, product)
+        write_headers(all_guides, product)
+        sync_homepage_guides(all_guides)
+        print("Updated sitemap.xml, llms.txt, llms-full.txt, _headers, homepage guides (robots.txt & _redirects untouched)")
     return 0
 
 

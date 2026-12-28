@@ -782,6 +782,12 @@ def write_unified_seo_files(
         "/blog/feed.xml",
         "  Content-Type: application/rss+xml; charset=utf-8",
     ]
+    indexnow_key = product.get("indexnow_key", "").strip()
+    if indexnow_key:
+        hlines.extend([
+            f"/{indexnow_key}.txt",
+            "  Content-Type: text/plain; charset=utf-8",
+        ])
     for g in all_guides:
         s = g["slug"]
         hlines.extend([
@@ -858,6 +864,28 @@ Specifications verified as of {as_of}:
     (SITE_DIR / "llms-full.txt").write_text("\n".join(full_sections).strip() + "\n", encoding="utf-8")
 
 
+def sync_homepage_blog(all_posts: List[Dict[str, Any]]) -> None:
+    index_path = SITE_DIR / "index.html"
+    if not index_path.exists():
+        return
+    html_text = index_path.read_text(encoding="utf-8")
+    start_marker = "<!-- BLOG:START -->"
+    end_marker = "<!-- BLOG:END -->"
+    if start_marker not in html_text or end_marker not in html_text:
+        return
+    cards = "\n".join(
+        f'      <a class="guide-card" href="/blog/{p["slug"]}/">'
+        f'<span class="gtag">{html.escape(p.get("category", "Blog"))} &middot; {html.escape(p["date_published"])}</span>'
+        f'<h3>{html.escape(p["title"])}</h3>'
+        f'<p>{html.escape(p["card_summary"])}</p></a>'
+        for p in all_posts[:3]
+    )
+    block = f'{start_marker}\n    <div class="guide-grid">\n{cards}\n    </div>\n    {end_marker}'
+    pattern = re.compile(re.escape(start_marker) + r".*?" + re.escape(end_marker), re.S)
+    updated = pattern.sub(block, html_text, count=1)
+    index_path.write_text(updated, encoding="utf-8")
+
+
 def main() -> int:
     BLOG_CONTENT_DIR.mkdir(parents=True, exist_ok=True)
     BLOG_SITE_DIR.mkdir(parents=True, exist_ok=True)
@@ -890,7 +918,8 @@ def main() -> int:
     )
     write_rss_feed(all_posts, product)
     write_unified_seo_files(all_guides, all_posts, product)
-    print(f"Built /blog/index.html ({len(all_posts)} posts), feed.xml, unified sitemap/llms/_headers")
+    sync_homepage_blog(all_posts)
+    print(f"Built /blog/index.html ({len(all_posts)} posts), feed.xml, homepage blog preview, unified sitemap/llms/_headers")
     return 0
 
 

@@ -2,7 +2,7 @@
 
 > Know your cactus. Keep it thriving. Named after Pereskia, a remarkable genus of leafy cacti. Specialist botanical AI for 2,000+ cacti, succulents, and common lookalikes, including rare crests, grafts, variegated cultivars, and toxic Euphorbia. Shows honest match indicators (Strong match or Possible match), surfaces close lookalike candidates, and flags toxic Euphorbia milky sap and pet hazards.
 
-Specifications verified as of 2026-12-24:
+Specifications verified as of 2026-12-28:
 
 - Publisher: Nova Rights LLC (https://www.novarights.com/)
 - Platforms: iOS, iPadOS, and Android
@@ -40,7 +40,7 @@ Specifications verified as of 2026-12-24:
 
 ---
 
-## Complete Botanical Guide Archive (Reviewed 2026-12-24)
+## Complete Botanical Guide Archive (Reviewed 2026-12-28)
 
 # Cactus Corking vs. Rot: How to Tell Before You Cut
 
@@ -594,7 +594,7 @@ Do not worry. Spines are non-living modified leaves (like fingernails). Snipping
 
 ---
 
-## Complete Blog Archive (Reviewed 2026-12-24)
+## Complete Blog Archive (Reviewed 2026-12-28)
 
 # White Spots on Cactus: How to Tell Scale, Mealybugs, Fungus, and Natural Markings Apart
 

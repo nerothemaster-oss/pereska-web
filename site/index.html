@@ -8,6 +8,8 @@
 <meta name="theme-color" content="#071C12">
 <meta name="apple-itunes-app" content="app-id=6762446386">
 <link rel="canonical" href="https://pereska.app/">
+<link rel="alternate" type="application/rss+xml" title="Pereska Blog RSS" href="https://pereska.app/blog/feed.xml">
+<link rel="alternate" type="text/plain" title="Pereska LLMs Directory" href="https://pereska.app/llms.txt">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 
@@ -65,6 +67,60 @@
         "name": "Nova Rights LLC",
         "url": "https://www.novarights.com/"
       }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pereska.app/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does Pereska handle uncertain identifications and close lookalikes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Juvenile seedlings, unlabeled hybrids, and non-flowering stems can genuinely look alike. Instead of pretending every photo is 100% certain, Pereska shows clear Strong match or Possible match indicators and lets you switch between Close Matches with each candidate's own toxicity, rarity, and care profile."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Pereska tell a true cactus apart from a toxic Euphorbia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Pereska's specialist AI covers 2,000+ cacti, succulents, and lookalikes including succulent Euphorbia, crested, monstrose, variegated, and grafted forms, surfacing prominent milky-sap and pet safety cautions right on the plant overview."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the Multi-Photo Cactus Doctor work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open any plant's Doctor tab (or the global Doctor tab) to ask about brown spots, wrinkled ribs, pests, or stretching. You can compare up to 3 photos over time side by side, automatically paired with your recent watering log, and set a 7-day re-check reminder to verify recovery."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Pereska's Care Calendar prevent root rot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Instead of nagging you to water on a rigid schedule, Pereska estimates a species-matched soil-check interval adjusted for your setup (Warm indoors, Cool winter, or Outdoors). When a check is due, tap Watered, Still damp (automatically snoozes +7 days so wet soil can finish drying), or Dry · Skipped."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do EXIF GPS stripping, Appraisal Cards, and CSV export protect my privacy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Before any photo leaves your device for scanning or Cactus Doctor triage, Pereska strips embedded GPS EXIF coordinates. Your plant collection lives on-device, shared Appraisal Cards omit private notes and prices paid, and you can export your full CSV ledger anytime for free."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which devices are supported, and why the name Pereska?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pereska runs natively on iPhone, iPad (with a spacious two-column Atlas and side-by-side Doctor layout), and Android. The name comes from Pereskia, a remarkable genus of leafy cacti that combines woody stems and true leaves with classic spiny cactus areoles."
+          }
+        }
+      ]
     }
   ]
 }
@@ -1033,6 +1089,27 @@ footer a:hover{color:var(--mint)}
   </div>
 </section>
 
+<!-- LATEST BOTANICAL BLOG -->
+<section class="blog-home" id="blog" style="padding:84px 0;border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">Pereska Botanical Journal</div>
+      <h2 style="margin:14px 0 14px">Latest diagnostic &amp; <span class="accent-em">grower field notes.</span></h2>
+      <p class="lead">Evidence-backed breakdowns for yellowing stems, white spots, toxic lookalikes, and watering checks, updated twice weekly.</p>
+    </div>
+    <!-- BLOG:START -->
+    <div class="guide-grid">
+      <a class="guide-card" href="/blog/white-spots-on-cactus-scale-mealybugs-fungus/"><span class="gtag">Cactus Doctor &middot; 2026-12-25</span><h3>White Spots on Cactus: How to Tell Scale, Mealybugs, Fungus, and Natural Markings Apart</h3><p>Tell armored cactus scale, cottony mealybugs, damp-room mold, dried Euphorbia latex, and normal Astrophytum flecks apart with a safe two-swab bench test.</p></a>
+      <a class="guide-card" href="/blog/is-my-cactus-dying-dead-or-recoverable/"><span class="gtag">Cactus Doctor &middot; 2026-12-25</span><h3>Is My Cactus Dying? How to Tell If Your Cactus Is Dead, Rotting, or Recoverable</h3><p>Wrinkled, brown, leaning, or soft? Run three fast physical checks to separate terminal rot from dormancy, woody corking, and dehydrated Christmas cacti.</p></a>
+      <a class="guide-card" href="/blog/is-cactus-toxic-to-cats-safe-cacti-vs-euphorbia/"><span class="gtag">Botanical ID &middot; 2026-12-25</span><h3>Is Christmas Cactus Toxic to Cats? Safe Cacti vs. Toxic Euphorbia Lookalikes</h3><p>True Christmas, Thanksgiving, and Easter cacti (Schlumbergera) are non-toxic to cats, while retail &#x27;Assorted Cactus&#x27; pots often hide caustic Euphorbia lookalikes or glochid-covered Opuntia.</p></a>
+    </div>
+    <!-- BLOG:END -->
+    <div class="guides-more">
+      <a class="btn btn-ghost" href="/blog/">Read all blog posts &rarr;</a>
+    </div>
+  </div>
+</section>
+
 <!-- FAQ -->
 <section class="faq" id="faq">
   <div class="wrap">
@@ -1139,6 +1216,10 @@ footer a:hover{color:var(--mint)}
 
   document.querySelectorAll(".js-ios").forEach(function(a){ a.href = iosUrl; });
   document.querySelectorAll(".js-android").forEach(function(a){ a.href = playUrl; });
+  if (/Android/i.test(navigator.userAgent)) {
+    var stickyBtn = document.querySelector("#sticky .btn");
+    if (stickyBtn) { stickyBtn.href = playUrl; stickyBtn.textContent = "Google Play"; }
+  }
 
   /* ---- Interactive Hero Workspace Tabs (Overview | Care | Doctor) ---- */
   var wsBtns = document.querySelectorAll(".ws-btn");

@@ -336,6 +336,114 @@
           "how to root a christmas cactus (1K-10K/mo, Low idx 31)"
         ]
       }
+    },
+    {
+      "priority": 13,
+      "status": "queued",
+      "slug": "christmas-cactus-care-watering-light-blooming",
+      "category": "Seasonal Care",
+      "target_pereska_feature": "Specialist Cactus & Epiphyte ID (tell Schlumbergera truncata vs. S. bridgesii apart) + Epiphyte Soil-Check Care Calendar",
+      "related_guide_slugs": [
+        "cactus-soil-mix-grit-ratio",
+        "cactus-winter-dormancy-watering"
+      ],
+      "keyword_evidence": {
+        "source": "Google Keyword Planner (US, English)",
+        "captured_date": "2026-12-27",
+        "primary_keyword": "christmas cactus care",
+        "avg_monthly_searches": "10K-100K",
+        "competition": "Low",
+        "competition_index": 15,
+        "yoy_change": "+900% on 'christmas cactus care in winter' & +99,900% seasonal peak on 'christmas cactus watering guide'",
+        "cpc_low_usd": "0.03",
+        "cpc_high_usd": "0.07",
+        "secondary_keywords": [
+          "christmas cactus care in winter (10-100/mo, Medium idx 35, +900% YoY)",
+          "winter cactus care (100-1K/mo, Medium idx 37, $0.03-$0.07 CPC)",
+          "holiday cactus varieties (1K-10K/mo)"
+        ]
+      }
+    },
+    {
+      "priority": 14,
+      "status": "queued",
+      "slug": "prickly-pear-cactus-care-indoor-and-outdoor",
+      "category": "Seasonal Care",
+      "target_pereska_feature": "Specialist Opuntia ID (top-3 scanned genus in Pereska) + Handling/Glochid Safety Alerts + Soil-Check Reminders",
+      "related_guide_slugs": [
+        "cactus-soil-mix-grit-ratio",
+        "cactus-winter-dormancy-watering"
+      ],
+      "keyword_evidence": {
+        "source": "Google Keyword Planner (US, English)",
+        "captured_date": "2026-12-27",
+        "primary_keyword": "prickly pear care",
+        "avg_monthly_searches": "1K-10K",
+        "competition": "Low",
+        "competition_index": 8,
+        "yoy_change": "+900% on 'how to grow prickly pear cactus from pad'",
+        "cpc_low_usd": "0.02",
+        "cpc_high_usd": "0.63",
+        "secondary_keywords": [
+          "how to propagate a prickly pear cactus (1K-10K/mo, Low idx 3, $0.01-$0.09 CPC)",
+          "how to grow prickly pear cactus from pad (100-1K/mo, Low idx 8, +900% YoY)",
+          "prickly pear cactus turning yellow (100-1K/mo, Low idx 1)"
+        ]
+      }
+    },
+    {
+      "priority": 15,
+      "status": "queued",
+      "slug": "moon-cactus-care-and-grafted-cactus-lifespan",
+      "category": "Rare & Collector",
+      "target_pereska_feature": "Grafted Specimen ID (Gymnocalycium mihanovichii scion + Hylocereus rootstock) + Multi-Photo Doctor graft-union checks",
+      "related_guide_slugs": [
+        "remove-glued-straw-flower-moon-cactus",
+        "crested-vs-monstrose-cactus"
+      ],
+      "keyword_evidence": {
+        "source": "Google Keyword Planner (US, English)",
+        "captured_date": "2026-12-25",
+        "primary_keyword": "moon cactus care",
+        "avg_monthly_searches": "100-1K (GKP mid: 500)",
+        "competition": "Low",
+        "competition_index": 8,
+        "yoy_change": "0%",
+        "cpc_low_usd": "0.01",
+        "cpc_high_usd": "2.17",
+        "secondary_keywords": [
+          "grafted cactus care (100-1K/mo, Low idx 4)",
+          "moon cactus top turning brown (100-1K/mo, Low idx 2)",
+          "caring for a moon cactus (100-1K/mo, Low idx 8)"
+        ]
+      }
+    },
+    {
+      "priority": 16,
+      "status": "queued",
+      "slug": "best-cactus-identifier-apps-compared",
+      "category": "Botanical ID",
+      "target_pereska_feature": "Specialist Cactus & Succulent AI (2,000+ species, Strong/Possible match + Close Matches, Euphorbia sap alerts, 4-tier Rarity & Appraisal Cards, Multi-Photo Cactus Doctor, free CSV export)",
+      "related_guide_slugs": [
+        "euphorbia-vs-cactus",
+        "san-pedro-vs-peruvian-torch-lookalikes"
+      ],
+      "keyword_evidence": {
+        "source": "Google Keyword Planner (US, English)",
+        "captured_date": "2026-12-25",
+        "primary_keyword": "cactus identifier",
+        "avg_monthly_searches": "100-1K (GKP mid: 500)",
+        "competition": "Low",
+        "competition_index": 18,
+        "yoy_change": "0%",
+        "cpc_low_usd": "0.70",
+        "cpc_high_usd": "1.97",
+        "secondary_keywords": [
+          "identify cactus (100-1K/mo, Medium idx 43, $0.49-$1.78 CPC)",
+          "identifying cactus plants (100-1K/mo, Medium idx 43)",
+          "identifying cactus varieties (10-100/mo, Low idx 17)"
+        ]
+      }
     }
   ]
 }
