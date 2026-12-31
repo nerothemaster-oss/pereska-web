@@ -151,7 +151,7 @@
     },
     {
       "priority": 6,
-      "status": "queued",
+      "status": "published",
       "slug": "christmas-cactus-care-watering-light-blooming",
       "category": "Seasonal Care",
       "target_pereska_feature": "Specialist Cactus & Epiphyte ID (tell Schlumbergera truncata vs. S. bridgesii apart) + Epiphyte Soil-Check Care Calendar",
@@ -174,7 +174,8 @@
           "winter cactus care (100-1K/mo, Medium idx 37, $0.03-$0.07 CPC)",
           "holiday cactus varieties (1K-10K/mo)"
         ]
-      }
+      },
+      "published_date": "2026-12-31"
     },
     {
       "priority": 7,
