@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Download Pereska — AI Cactus &amp; Succulent Identifier (iOS &amp; Android)</title>
+  <meta name="description" content="Identify cacti, spot toxic Euphorbia lookalikes, and diagnose root rot with Pereska. 2 free scans daily on iOS and Android.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pereska — AI Cactus &amp; Succulent Identifier">
+  <meta property="og:description" content="Spot toxic Euphorbia lookalikes &amp; diagnose root rot fast. 2 free scans daily on iOS &amp; Android.">
+  <meta property="og:image" content="https://pereska.app/assets/og.jpg">
+  <meta property="og:url" content="https://pereska.app/fb">
+  <script>
+    (function () {
+      var IOS_URL = "https://apps.apple.com/app/apple-store/id6762446386?pt=128630855&ct=facebook_bio&mt=8";
+      var ANDROID_URL = "https://play.google.com/store/apps/details?id=com.novarights.identifier.cactus&referrer=utm_source%3Dfacebook_bio%26utm_medium%3Dsocial";
+      var ua = navigator.userAgent || "";
+      var isAndroid = /Android/i.test(ua);
+      var isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+      if (isAndroid) {
+        window.location.replace(ANDROID_URL);
+      } else if (isIOS) {
+        window.location.replace(IOS_URL);
+      }
+    })();
+  </script>
+  <style>
+    :root {
+      --bg: #061710;
+      --card: #0c261b;
+      --border: rgba(74, 222, 128, 0.22);
+      --text: #f0fdf4;
+      --muted: #a7f3d0;
+      --accent: #22c55e;
+      --accent-hover: #16a34a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: radial-gradient(circle at 50% 20%, #113c27 0%, var(--bg) 68%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+    }
+    .card {
+      width: 100%;
+      max-width: 440px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    .logo {
+      width: 84px;
+      height: 84px;
+      border-radius: 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 28px;
+      letter-spacing: 0.08em;
+    }
+    p {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.5;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 14px 18px;
+      margin-bottom: 12px;
+      border-radius: 14px;
+      font-size: 16px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.12s ease, background 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-ios {
+      background: var(--accent);
+      color: #04110b;
+    }
+    .btn-ios:hover { background: var(--accent-hover); color: #f0fdf4; }
+    .btn-android {
+      background: rgba(74, 222, 128, 0.14);
+      color: var(--text);
+      border: 1px solid rgba(74, 222, 128, 0.45);
+    }
+    .btn-android:hover { background: rgba(74, 222, 128, 0.24); }
+    .site-link {
+      display: inline-block;
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 14px;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <img class="logo" src="/assets/logo-dark-256.png" alt="Pereska icon">
+    <h1>PERESKA</h1>
+    <p>AI Cactus &amp; Succulent Identifier &amp; Plant Doctor.<br>2 free scans daily on iOS &amp; Android.</p>
+    <a class="btn btn-ios" href="https://apps.apple.com/app/apple-store/id6762446386?pt=128630855&amp;ct=facebook_bio&amp;mt=8">Download on the App Store (iOS)</a>
+    <a class="btn btn-android" href="https://play.google.com/store/apps/details?id=com.novarights.identifier.cactus&amp;referrer=utm_source%3Dfacebook_bio%26utm_medium%3Dsocial">Get it on Google Play (Android)</a>
+    <a class="site-link" href="https://pereska.app/?utm_source=facebook_bio&amp;utm_medium=social">Visit pereska.app</a>
+  </main>
+</body>
+</html>
